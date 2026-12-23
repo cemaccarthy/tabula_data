@@ -2,6 +2,21 @@
  "app": "Tabula",
  "version": 1,
  "pinned": [],
- "order": {},
- "times": {}
+ "order": {
+  "Medications.csv": -1
+ },
+ "times": {
+  "Medications.csv": [
+   1798032835,
+   1798032985
+  ]
+ },
+ "looks": {
+  "Medications.csv": {
+   "head": true,
+   "cols": {
+    "B": 116
+   }
+  }
+ }
 }
