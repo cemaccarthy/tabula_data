@@ -1,11 +1,11 @@
-Medication,Dose,Doses/Day
-Escitalopram,20 mg,1
-Aripiprazole,4 mg,1
-Atomoxetine,50 mg,1
-Pregabalin,300 mg,2
-Propranolol,40 mg,2
-Dextroamphetamine ER,30 mg,1
-Dextroamphetamine IR,20 mg,1
-Clonazepam,1 mg,PRN
-Finasteride,1.25 mg,1
-Tretinoin,0.05%,1
+Medication,Dose
+Escitalopram,20 mg
+Aripiprazole,4 mg
+Atomoxetine,50 mg
+Pregabalin,300 mg
+Propranolol,40 mg
+Dextroamphetamine ER,30 mg
+Dextroamphetamine IR,20 mg
+Clonazepam,1 mg
+Finasteride,1.25 mg
+Tretinoin,0.05%
