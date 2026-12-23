@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798041102
+   1798041152
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -952,6 +952,23 @@
      "own": 1,
      "data": ",\nBitch mode,30\nFuck Racism,10\nPancakes,40\n",
      "agg": "last"
+    }
+   },
+   "pdf": {
+    "over": {
+     "board": {
+      "p": 0,
+      "x": 36,
+      "y": 70,
+      "s": 0.05357,
+      "bw": 1120
+     },
+     "table": {
+      "p": 0,
+      "x": 36,
+      "y": 224.37,
+      "s": 0.80486
+     }
     }
    }
   },
