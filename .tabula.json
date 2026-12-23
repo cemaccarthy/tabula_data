@@ -10,7 +10,7 @@
  "times": {
   "Medication.csv": [
    1798041853,
-   1798041883
+   1798041940
   ],
   "Medications.csv": [
    1798032835,
@@ -23,85 +23,46 @@
  },
  "looks": {
   "Medication.csv": {
+   "head": true,
    "cols": {
     "A": 179
    },
    "cells": {
     "A": {
-     "wt": -1,
-     "wb": -1,
-     "wl": -1,
-     "wr": -1
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "wr": 1
     },
     "A10": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A11": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A2": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A3": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A4": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A5": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A6": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A7": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A8": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     },
     "A9": {
-     "b": 1,
-     "ct": "blue",
-     "cr": "blue",
-     "cb": "blue",
-     "cl": "blue"
+     "b": 1
     }
    }
   },
