@@ -5,6 +5,7 @@
  "order": {
   "Medication.csv": -3,
   "Mental Illnesses I May Have.csv": -4,
+  "Products to Purchase.csv": -6,
   "schizoid-traits-checklist.csv": -5
  },
  "times": {
@@ -15,6 +16,10 @@
   "Mental Illnesses I May Have.csv": [
    1798057993,
    1798066752
+  ],
+  "Products to Purchase.csv": [
+   1798069597,
+   1798069597
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
