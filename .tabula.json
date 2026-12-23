@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798041152
+   1798041735
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -18,6 +18,10 @@
  },
  "looks": {
   "Medications.csv": {
+   "trim": {
+    "c": 8,
+    "r": 14
+   },
    "head": true,
    "side": 1,
    "cols": {
@@ -940,6 +944,17 @@
     }
    },
    "charts": {
+    "5fe6a6d4-85c9-479d-be23-7775d7ac9918": {
+     "type": "columns",
+     "title": "",
+     "range": "B17",
+     "w": 6,
+     "h": 4,
+     "o": 2,
+     "col": "accent",
+     "look": "glow",
+     "spark": "area"
+    },
     "cef6ba38-18ec-4e6e-8e29-662d35e76311": {
      "type": "ring",
      "title": "What",
