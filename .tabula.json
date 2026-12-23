@@ -13,7 +13,7 @@
   ],
   "Technology to Purchase.csv": [
    1798034371,
-   1798034420
+   1798034429
   ]
  },
  "looks": {
@@ -76,12 +76,7 @@
    }
   },
   "Technology to Purchase.csv": {
-   "head": true,
-   "cells": {
-    "A1": {
-     "bg": "green"
-    }
-   }
+   "head": true
   }
  }
 }
