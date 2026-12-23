@@ -1,11 +1,11 @@
-Medication,Dose,Time Taken,,Formulation,Dose/Unit
-Escitalopram,20 mg,08:00,,Tablet,20 mg
-Aripiprazole,4 mg,08:00,,Tablet,4 mg
-Atomoxetine,50 mg,08:00,,Capsule,25 mg
-Pregabalin,300 mg,08:00,20:00,Capsule,75 mg
-Propranolol,40 mg,08:00,14:00,Tablet,20 mg
-Dextroamphetamine ER,30 mg,08:00,,Capsule,15 mg
-Dextroamphetamine IR,20 mg,16:00,,Tablet,20 mg
-Clonazepam,1 mg,PRN,,Tablet,0.5 mg
-Finasteride,1.25 mg,8:00,,Tablet,5 mg
-Tretinoin,0.05%,21:00,,Cream,0.05%
+Medication,Dose,Time Taken,,Formulation,Dose/Unit,
+Escitalopram,20 mg,08:00,,Tablet,20 mg,1
+Aripiprazole,4 mg,08:00,,Tablet,4 mg,2
+Atomoxetine,50 mg,08:00,,Capsule,25 mg,2
+Pregabalin,300 mg,08:00,20:00,Capsule,75 mg,
+Propranolol,40 mg,08:00,14:00,Tablet,20 mg,
+Dextroamphetamine ER,30 mg,08:00,,Capsule,15 mg,
+Dextroamphetamine IR,20 mg,16:00,,Tablet,20 mg,
+Clonazepam,1 mg,PRN,,Tablet,0.5 mg,
+Finasteride,1.25 mg,8:00,,Tablet,5 mg,
+Tretinoin,0.05%,21:00,,Cream,0.05%,
