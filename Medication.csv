@@ -2,10 +2,10 @@ Medication,Dose,Time Taken,
 Escitalopram,20 mg,08:00,
 Aripiprazole,4 mg,08:00,
 Atomoxetine,50 mg,08:00,
-Pregabalin,300 mg,08:00,
-Propranolol,40 mg,08:00,
+Pregabalin,300 mg,08:00,20:00
+Propranolol,40 mg,08:00,14:00
 Dextroamphetamine ER,30 mg,08:00,
-Dextroamphetamine IR,20 mg,,16:00
+Dextroamphetamine IR,20 mg,16:00,
 Clonazepam,1 mg,PRN,
-Finasteride,1.25 mg,,
-Tretinoin,0.05%,,
+Finasteride,1.25 mg,8:00,
+Tretinoin,0.05%,21:00,
