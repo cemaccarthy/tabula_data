@@ -3,54 +3,20 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Medication Timeline.csv": -2,
-  "Medications.csv": -1
+  "Medications.csv": -1,
+  "Purchasing List.csv": -2
  },
  "times": {
-  "Medication Timeline.csv": [
-   1798035179,
-   1798036489
-  ],
   "Medications.csv": [
    1798032835,
    1798034151
+  ],
+  "Purchasing List.csv": [
+   1798036938,
+   1798036953
   ]
  },
  "looks": {
-  "Medication Timeline.csv": {
-   "head": true,
-   "cells": {
-    "1": {
-     "bg": "blue"
-    }
-   },
-   "charts": {
-    "51996501-ac21-4838-8e8f-baf68d933795": {
-     "type": "timeline",
-     "title": "",
-     "range": "",
-     "w": 6,
-     "h": 4,
-     "o": 1,
-     "col": "accent",
-     "look": "glow",
-     "own": 1,
-     "data": ",Start,End\nEsitaltopram,0,1\nTest,3,5\n"
-    },
-    "bbf29bb9-362f-423a-b821-828e0ec09ad7": {
-     "type": "compare",
-     "title": "",
-     "range": "",
-     "w": 6,
-     "h": 4,
-     "o": 2,
-     "col": "accent",
-     "look": "glow",
-     "own": 1,
-     "data": ",Before,After\n"
-    }
-   }
-  },
   "Medications.csv": {
    "head": true,
    "cols": {
@@ -106,6 +72,13 @@
      "col": "accent",
      "look": "glow",
      "spark": "area"
+    }
+   }
+  },
+  "Purchasing List.csv": {
+   "cells": {
+    "1": {
+     "bg": "green"
     }
    }
   }
