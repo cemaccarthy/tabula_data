@@ -1,4 +1,4 @@
-Medication,Dose,Time Taken,,Formulation,Dose/Unit,
+Medication,Dose,Time Taken,,Formulation,Dose/Unit,Units/Dose
 Escitalopram,20 mg,08:00,,Tablet,20 mg,1
 Aripiprazole,4 mg,08:00,,Tablet,4 mg,2
 Atomoxetine,50 mg,08:00,,Capsule,25 mg,2
