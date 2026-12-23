@@ -10,7 +10,7 @@
  "times": {
   "Medication.csv": [
    1798041853,
-   1798048064
+   1798048086
   ],
   "Medications.csv": [
    1798032835,
@@ -23,6 +23,10 @@
  },
  "looks": {
   "Medication.csv": {
+   "trim": {
+    "c": 13,
+    "r": 11
+   },
    "head": true,
    "side": 1,
    "cols": {
