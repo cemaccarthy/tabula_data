@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798038481
+   1798038509
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -25,7 +25,7 @@
     "C": 122,
     "D": 140,
     "E": 109,
-    "F": 208
+    "G": 208
    },
    "cells": {
     "1": {
@@ -51,7 +51,7 @@
     "2ed03234-a8e0-42c9-8702-f76d6c4539df": {
      "type": "metric",
      "title": "Medication Dosing",
-     "range": "A12:F12",
+     "range": "A12:G12",
      "w": 6,
      "h": 4,
      "o": 1,
