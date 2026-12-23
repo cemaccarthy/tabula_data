@@ -13,7 +13,7 @@
   ],
   "Mental Illnesses I May Have.csv": [
    1798057993,
-   1798058983
+   1798058992
   ]
  },
  "looks": {
@@ -839,7 +839,8 @@
   },
   "Mental Illnesses I May Have.csv": {
    "cols": {
-    "A": 348
+    "A": 348,
+    "B": 115
    },
    "cells": {
     "1": {
