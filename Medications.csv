@@ -1,4 +1,4 @@
-Medication,Dose (Total),Doses Per Day,Amount per Dose,Formulation,,Route of Administration
+Medication,Dose (Total),Doses Per Day,Amount per Dose,Formulation,"Number of Tablets, Pills, etc.",Route of Administration
 Escitalopram,20 mg,1,20 mg,Tablet,,Oral
 Aripiprazole,4 mg,1,4 mg,Tablet,,Oral
 Atomoxetine,50 mg,1,50 mg,Capsule,,Oral
