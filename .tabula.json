@@ -14,7 +14,7 @@
   ],
   "Mental Illnesses I May Have.csv": [
    1798057993,
-   1798061248
+   1798066752
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -844,6 +844,7 @@
   },
   "Mental Illnesses I May Have.csv": {
    "trim": {
+    "c": 5,
     "r": 10
    },
    "cols": {
@@ -886,20 +887,64 @@
      "cr": "blue"
     },
     "A1": {
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red",
+     "wt": 2,
+     "wl": 2
+    },
+    "A10": {
+     "wb": 2,
+     "cb": "red",
+     "cl": "red",
+     "wl": 2
+    },
+    "A2": {
+     "cl": "red",
+     "wl": 2
+    },
+    "A3": {
+     "cl": "red",
+     "wl": 2
+    },
+    "A4": {
+     "cl": "red",
+     "wl": 2
+    },
+    "A5": {
+     "cl": "red",
+     "wl": 2
     },
     "A6": {
      "wr": 1,
      "cr": "blue",
-     "wl": 0
+     "wl": 2,
+     "cl": "red"
     },
     "A7": {
      "b": 1,
      "wr": 1,
-     "wl": 0
+     "wl": 2,
+     "cl": "red"
+    },
+    "A8": {
+     "cl": "red",
+     "wl": 2
+    },
+    "A9": {
+     "cl": "red",
+     "wl": 2
     },
     "B": {
      "cr": "blue"
+    },
+    "B1": {
+     "ct": "red",
+     "wt": 2
+    },
+    "B10": {
+     "wb": 2,
+     "cb": "red"
     },
     "B6": {
      "wr": 1,
@@ -911,6 +956,14 @@
     },
     "C": {
      "cr": "blue"
+    },
+    "C1": {
+     "ct": "red",
+     "wt": 2
+    },
+    "C10": {
+     "wb": 2,
+     "cb": "red"
     },
     "C6": {
      "wr": 1,
@@ -924,6 +977,14 @@
      "wr": 1,
      "cr": "blue"
     },
+    "D1": {
+     "ct": "red",
+     "wt": 2
+    },
+    "D10": {
+     "wb": 2,
+     "cb": "red"
+    },
     "D6": {
      "wr": 1,
      "cr": "blue"
@@ -936,13 +997,50 @@
      "wr": 1,
      "cr": "blue"
     },
+    "E1": {
+     "ct": "red",
+     "cr": "red",
+     "wt": 2,
+     "wr": 2
+    },
+    "E10": {
+     "cr": "red",
+     "wb": 2,
+     "cb": "red",
+     "wr": 2
+    },
+    "E2": {
+     "cr": "red",
+     "wr": 2
+    },
+    "E3": {
+     "cr": "red",
+     "wr": 2
+    },
+    "E4": {
+     "cr": "red",
+     "wr": 2
+    },
+    "E5": {
+     "cr": "red",
+     "wr": 2
+    },
     "E6": {
-     "wr": 1,
-     "cr": "blue"
+     "wr": 2,
+     "cr": "red"
     },
     "E7": {
      "b": 1,
-     "wr": 1
+     "wr": 2,
+     "cr": "red"
+    },
+    "E8": {
+     "cr": "red",
+     "wr": 2
+    },
+    "E9": {
+     "cr": "red",
+     "wr": 2
     }
    }
   },
