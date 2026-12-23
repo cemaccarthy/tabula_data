@@ -9,7 +9,7 @@
  "times": {
   "Medication Timeline.csv": [
    1798035179,
-   1798035873
+   1798036489
   ],
   "Medications.csv": [
    1798032835,
@@ -36,6 +36,18 @@
      "look": "glow",
      "own": 1,
      "data": ",Start,End\nEsitaltopram,0,1\nTest,3,5\n"
+    },
+    "bbf29bb9-362f-423a-b821-828e0ec09ad7": {
+     "type": "compare",
+     "title": "",
+     "range": "",
+     "w": 6,
+     "h": 4,
+     "o": 2,
+     "col": "accent",
+     "look": "glow",
+     "own": 1,
+     "data": ",Before,After\n"
     }
    }
   },
