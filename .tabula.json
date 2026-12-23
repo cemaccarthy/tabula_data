@@ -3,12 +3,17 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Medications.csv": -1
+  "Medications.csv": -1,
+  "Technology to Purchase.csv": -2
  },
  "times": {
   "Medications.csv": [
    1798032835,
    1798034151
+  ],
+  "Technology to Purchase.csv": [
+   1798034371,
+   1798034401
   ]
  },
  "looks": {
@@ -69,6 +74,9 @@
      "spark": "area"
     }
    }
+  },
+  "Technology to Purchase.csv": {
+   "head": true
   }
  }
 }
