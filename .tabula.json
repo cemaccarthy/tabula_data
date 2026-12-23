@@ -10,7 +10,7 @@
  "times": {
   "Medication.csv": [
    1798041853,
-   1798042095
+   1798042123
   ],
   "Medications.csv": [
    1798032835,
@@ -73,6 +73,9 @@
     "C1": {
      "al": "c"
     }
+   },
+   "merges": {
+    "D6": "F6"
    }
   },
   "Medications.csv": {
