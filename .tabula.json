@@ -13,7 +13,7 @@
   ],
   "Purchasing List.csv": [
    1798036938,
-   1798037198
+   1798037266
   ]
  },
  "looks": {
@@ -79,7 +79,12 @@
    "head": true,
    "cells": {
     "1": {
-     "bg": "blue"
+     "bg": "blue",
+     "fg": 0
+    },
+    "A": {
+     "fg": "green",
+     "b": 1
     }
    },
    "charts": {
