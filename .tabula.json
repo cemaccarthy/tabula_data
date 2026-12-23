@@ -9,7 +9,7 @@
  "times": {
   "Medication Timeline.csv": [
    1798035179,
-   1798035261
+   1798035873
   ],
   "Medications.csv": [
    1798032835,
@@ -18,6 +18,12 @@
  },
  "looks": {
   "Medication Timeline.csv": {
+   "head": true,
+   "cells": {
+    "1": {
+     "bg": "blue"
+    }
+   },
    "charts": {
     "51996501-ac21-4838-8e8f-baf68d933795": {
      "type": "timeline",
