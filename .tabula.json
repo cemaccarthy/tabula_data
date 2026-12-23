@@ -13,7 +13,7 @@
   ],
   "Mental Illnesses I May Have.csv": [
    1798057993,
-   1798058504
+   1798058524
   ]
  },
  "looks": {
@@ -851,8 +851,6 @@
      "ct": "red"
     },
     "7": {
-     "wt": 2,
-     "ct": "red",
      "cb": "red",
      "wb": 2
     },
