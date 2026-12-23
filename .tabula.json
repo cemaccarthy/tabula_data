@@ -3,10 +3,15 @@
  "version": 1,
  "pinned": [],
  "order": {
+  "Medication.csv": -3,
   "Medications.csv": -1,
   "Purchasing List.csv": -2
  },
  "times": {
+  "Medication.csv": [
+   1798041853,
+   1798041883
+  ],
   "Medications.csv": [
    1798032835,
    1798041735
@@ -17,6 +22,89 @@
   ]
  },
  "looks": {
+  "Medication.csv": {
+   "cols": {
+    "A": 179
+   },
+   "cells": {
+    "A": {
+     "wt": -1,
+     "wb": -1,
+     "wl": -1,
+     "wr": -1
+    },
+    "A10": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A11": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A2": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A3": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A4": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A5": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A6": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A7": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A8": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    },
+    "A9": {
+     "b": 1,
+     "ct": "blue",
+     "cr": "blue",
+     "cb": "blue",
+     "cl": "blue"
+    }
+   }
+  },
   "Medications.csv": {
    "trim": {
     "c": 8,
