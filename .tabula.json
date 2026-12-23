@@ -13,7 +13,7 @@
   ],
   "Purchasing List.csv": [
    1798036938,
-   1798037147
+   1798037198
   ]
  },
  "looks": {
@@ -79,13 +79,20 @@
    "head": true,
    "cells": {
     "1": {
-     "bg": "green"
-    },
-    "A": {
      "bg": "blue"
-    },
-    "A1": {
-     "bg": "blue"
+    }
+   },
+   "charts": {
+    "eef76ffd-aaea-4397-98bd-45ad76437e4c": {
+     "type": "columns",
+     "title": "",
+     "range": "A:A",
+     "w": 6,
+     "h": 4,
+     "o": 1,
+     "col": "accent",
+     "look": "glow",
+     "spark": "area"
     }
    }
   }
