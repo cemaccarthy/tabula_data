@@ -18,7 +18,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798066958
+   1798066991
   ]
  },
  "looks": {
@@ -1087,24 +1087,28 @@
     "A10": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A11": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A12": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A13": {
      "bg": "blue",
      "cb": "blue",
      "cl": "blue",
      "wb": 2,
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A2": {
      "bg": "blue",
@@ -1114,37 +1118,44 @@
     "A3": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A4": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A5": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A6": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A7": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A8": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "A9": {
      "bg": "blue",
      "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "ct": "red"
     },
     "B1": {
      "ct": "red",
@@ -1152,84 +1163,242 @@
     },
     "B10": {
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B11": {
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B12": {
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B13": {
      "bg": "blue",
      "b": 1,
      "cb": "blue",
-     "wb": 2
+     "wb": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "B2": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "cl": "red"
     },
     "B3": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B4": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B5": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B6": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B7": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B8": {
      "al": "l",
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "B9": {
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "ct": "red",
+     "cl": "red"
     },
     "C1": {
      "ct": "red",
      "wt": 2
     },
+    "C10": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C11": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C12": {
+     "ct": "red",
+     "cl": "red"
+    },
     "C13": {
      "cb": "blue",
-     "wb": 2
+     "wb": 2,
+     "ct": "red",
+     "cl": "red"
+    },
+    "C2": {
+     "cl": "red"
+    },
+    "C3": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C4": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C5": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C6": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C7": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C8": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "C9": {
+     "ct": "red",
+     "cl": "red"
     },
     "D1": {
      "ct": "red",
      "wt": 2
     },
+    "D10": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D11": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D12": {
+     "ct": "red",
+     "cl": "red"
+    },
     "D13": {
      "cb": "blue",
-     "wb": 2
+     "wb": 2,
+     "ct": "red",
+     "cl": "red"
+    },
+    "D2": {
+     "cl": "red"
+    },
+    "D3": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D4": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D5": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D6": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D7": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D8": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "D9": {
+     "ct": "red",
+     "cl": "red"
     },
     "E1": {
      "ct": "red",
      "wt": 2
     },
+    "E10": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E11": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E12": {
+     "ct": "red",
+     "cl": "red"
+    },
     "E13": {
      "cb": "blue",
-     "wb": 2
+     "wb": 2,
+     "ct": "red",
+     "cl": "red"
+    },
+    "E2": {
+     "cl": "red"
+    },
+    "E3": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E4": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E5": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E6": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E7": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E8": {
+     "ct": "red",
+     "cl": "red"
+    },
+    "E9": {
+     "ct": "red",
+     "cl": "red"
     },
     "F1": {
      "ct": "red",
@@ -1239,53 +1408,76 @@
     },
     "F10": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F11": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F12": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F13": {
      "cr": "blue",
      "cb": "blue",
      "wr": 2,
-     "wb": 2
+     "wb": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F2": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "cl": "red"
     },
     "F3": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F4": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F5": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F6": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F7": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F8": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     },
     "F9": {
      "cr": "blue",
-     "wr": 2
+     "wr": 2,
+     "ct": "red",
+     "cl": "red"
     }
    }
   }
