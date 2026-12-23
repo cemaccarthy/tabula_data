@@ -1,6 +1,6 @@
 Medication,Dose,Doses/Day,Time Taken,,Formulation,Dose/Unit,Units/Dose,Total Quantity/Day,Drug Class
 Escitalopram,20 mg,1,08:00,,Tablet,20 mg,1,20 mg,Selective-Serotonin Reuptake Inhibitor
-Aripiprazole,4 mg,1,08:00,,Tablet,4 mg,2,4 mg,
+Aripiprazole,4 mg,1,08:00,,Tablet,4 mg,2,4 mg,Atypical Antipsychotic
 Atomoxetine,50 mg,1,08:00,,Capsule,25 mg,2,50 mg,
 Pregabalin,150 mg,2,08:00,20:00,Capsule,75 mg,2,300 mg,
 Propranolol,20 mg,2,08:00,14:00,Tablet,20 mg,1,40 mg,
