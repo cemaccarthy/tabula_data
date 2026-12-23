@@ -3,20 +3,36 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Medications.csv": -1,
-  "Test.csv": -2
+  "Medication Timeline.csv": -2,
+  "Medications.csv": -1
  },
  "times": {
+  "Medication Timeline.csv": [
+   1798035179,
+   1798035187
+  ],
   "Medications.csv": [
    1798032835,
    1798034151
-  ],
-  "Test.csv": [
-   1798034761,
-   1798035096
   ]
  },
  "looks": {
+  "Medication Timeline.csv": {
+   "charts": {
+    "51996501-ac21-4838-8e8f-baf68d933795": {
+     "type": "timeline",
+     "title": "",
+     "range": "",
+     "w": 6,
+     "h": 4,
+     "o": 1,
+     "col": "accent",
+     "look": "glow",
+     "own": 1,
+     "data": ",Start,End\n"
+    }
+   }
+  },
   "Medications.csv": {
    "head": true,
    "cols": {
@@ -72,37 +88,6 @@
      "col": "accent",
      "look": "glow",
      "spark": "area"
-    }
-   }
-  },
-  "Test.csv": {
-   "head": true,
-   "cells": {
-    "A1": {
-     "bg": "red"
-    },
-    "A3": {
-     "bg": "red"
-    },
-    "B": {
-     "bg": "red"
-    },
-    "E": {
-     "bg": "red"
-    }
-   },
-   "charts": {
-    "29ada55a-69b1-4301-8730-f02bbf4f3f64": {
-     "type": "timeline",
-     "title": "diesel",
-     "range": "",
-     "w": 6,
-     "h": 4,
-     "o": 1,
-     "col": "accent",
-     "look": "glow",
-     "own": 1,
-     "data": ",Start,End\n,1,5\n"
     }
    }
   }
