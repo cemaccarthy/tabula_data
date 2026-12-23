@@ -8,7 +8,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798033915
+   1798034151
   ]
  },
  "looks": {
@@ -54,6 +54,19 @@
     },
     "F1": {
      "bg": "red"
+    }
+   },
+   "charts": {
+    "2ed03234-a8e0-42c9-8702-f76d6c4539df": {
+     "type": "metric",
+     "title": "Medication Dosing",
+     "range": "A12:F12",
+     "w": 6,
+     "h": 4,
+     "o": 1,
+     "col": "accent",
+     "look": "glow",
+     "spark": "area"
     }
    }
   }
