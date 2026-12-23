@@ -13,7 +13,7 @@
   ],
   "Mental Illnesses I May Have.csv": [
    1798057993,
-   1798058225
+   1798058309
   ]
  },
  "looks": {
@@ -835,6 +835,23 @@
     "K7": "M7",
     "K8": "M8",
     "K9": "M9"
+   }
+  },
+  "Mental Illnesses I May Have.csv": {
+   "head": true,
+   "cols": {
+    "A": 340
+   },
+   "cells": {
+    "1": {
+     "wl": 2,
+     "wr": 2,
+     "wt": 2,
+     "wb": 2
+    },
+    "A2": {
+     "b": 1
+    }
    }
   }
  }
