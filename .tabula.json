@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798034151
+   1798038360
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -72,6 +72,18 @@
      "col": "accent",
      "look": "glow",
      "spark": "area"
+    },
+    "8b46f23f-6ff3-4f7b-b47e-98060038a128": {
+     "type": "funnel",
+     "title": "",
+     "range": "",
+     "w": 6,
+     "h": 2,
+     "o": 2,
+     "col": "accent",
+     "look": "glow",
+     "own": 1,
+     "agg": "last"
     }
    }
   },
