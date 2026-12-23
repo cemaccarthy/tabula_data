@@ -6,7 +6,7 @@ Trait,4,Few or no activities give me pleasure,"Hobbies, food, outings or achieve
 Trait,5,I have no close friends or confidants outside my immediate family,"Nobody outside parents, siblings or children I would share personal things with",,
 Trait,6,Praise and criticism don't affect me much,Compliments and disapproval both leave me feeling about the same,,
 Trait,7,I come across as emotionally distant or show little emotion,"Others describe me as cold, detached or hard to read",,
-Total,,Traits answered Yes (out of 7),Counts automatically in Excel or Google Sheets; otherwise count by hand,"=COUNTIF(E2:E8,""Yes"")",
+Total,,Traits answered Yes (out of 7),Counts automatically in Excel or Google Sheets; otherwise count by hand,,
 Context,A,This pattern has been there since my teens or early adulthood,"Long-standing, rather than starting recently or after a specific event",,
 Context,B,It shows up in most areas of my life,"Work or school, family and social life, not just one setting",,
 Context,C,It causes me distress or problems in daily life,"Trouble with work, relationships or looking after myself",,
