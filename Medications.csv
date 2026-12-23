@@ -1,11 +1,11 @@
-Medication,Dose (Total),Doses Per Day,Amount per Dose,Formulation,Quanity Per Dose,Route of Administration
-Escitalopram,20 mg,1,20 mg,Tablet,1,Oral
-Aripiprazole,4 mg,1,4 mg,Tablet,2,Oral
-Atomoxetine,50 mg,1,50 mg,Capsule,2,Oral
-Pregabalin,300 mg,2,150 mg,Capsule,2,Oral
-Propranolol,40 mg,2,20 mg,Tablet,1,Oral
-Dextroamphetamine ER,30 mg,1,30 mg,ER Capsule,2,Oral
-Dextroamphetamine IR,20 mg,1,20 mg,IR Tablet,4,Oral
-Clonazepam,1 mg,PRN,1 mg,Tablet,2,Oral
-Finasteride,1.25 mg,1,1.25 mg,Tablet,0.25,Oral
-Tretinoin,0.05%,1,0.05%,Cream,1 application,Topical
+Medication,Dose (Total),Doses Per Day,Amount per Dose,Formulation,Quanity Per Dose,,Route of Administration
+Escitalopram,20 mg,1,20 mg,Tablet,1,,Oral
+Aripiprazole,4 mg,1,4 mg,Tablet,2,,Oral
+Atomoxetine,50 mg,1,50 mg,Capsule,2,,Oral
+Pregabalin,300 mg,2,150 mg,Capsule,2,,Oral
+Propranolol,40 mg,2,20 mg,Tablet,1,,Oral
+Dextroamphetamine ER,30 mg,1,30 mg,ER Capsule,2,,Oral
+Dextroamphetamine IR,20 mg,1,20 mg,IR Tablet,4,,Oral
+Clonazepam,1 mg,PRN,1 mg,Tablet,2,,Oral
+Finasteride,1.25 mg,1,1.25 mg,Tablet,0.25,,Oral
+Tretinoin,0.05%,1,0.05%,Cream,1 application,,Topical
