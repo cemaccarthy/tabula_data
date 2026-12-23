@@ -4,7 +4,8 @@
  "pinned": [],
  "order": {
   "Medication.csv": -3,
-  "Mental Illnesses I May Have.csv": -4
+  "Mental Illnesses I May Have.csv": -4,
+  "schizoid-traits-checklist.csv": -5
  },
  "times": {
   "Medication.csv": [
@@ -14,6 +15,10 @@
   "Mental Illnesses I May Have.csv": [
    1798057993,
    1798061248
+  ],
+  "schizoid-traits-checklist.csv": [
+   1798061757,
+   1798061781
   ]
  },
  "looks": {
@@ -939,6 +944,13 @@
      "b": 1,
      "wr": 1
     }
+   }
+  },
+  "schizoid-traits-checklist.csv": {
+   "cols": {
+    "D": 600,
+    "E": 252,
+    "F": 179
    }
   }
  }
