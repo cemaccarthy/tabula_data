@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798041086
+   1798041102
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -942,7 +942,7 @@
    "charts": {
     "cef6ba38-18ec-4e6e-8e29-662d35e76311": {
      "type": "ring",
-     "title": "",
+     "title": "What",
      "range": "",
      "w": 4,
      "h": 4,
@@ -950,7 +950,7 @@
      "col": "accent",
      "look": "glow",
      "own": 1,
-     "data": ",\nBitch mode,30\nFuck Racism,10\n",
+     "data": ",\nBitch mode,30\nFuck Racism,10\nPancakes,40\n",
      "agg": "last"
     }
    }
