@@ -18,7 +18,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798066913
+   1798066940
   ]
  },
  "looks": {
@@ -1079,43 +1079,76 @@
      "b": 1
     },
     "A1": {
-     "wl": 0
+     "ct": "blue",
+     "wl": 2,
+     "cl": "blue",
+     "wt": 2
     },
     "A10": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A11": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A12": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A13": {
-     "bg": "blue"
+     "bg": "blue",
+     "cb": "blue",
+     "cl": "blue",
+     "wb": 2,
+     "wl": 2
     },
     "A2": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A3": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A4": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A5": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A6": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A7": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A8": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
     },
     "A9": {
-     "bg": "blue"
+     "bg": "blue",
+     "cl": "blue",
+     "wl": 2
+    },
+    "B1": {
+     "ct": "blue",
+     "wt": 2
     },
     "B10": {
      "bg": "blue",
@@ -1131,7 +1164,9 @@
     },
     "B13": {
      "bg": "blue",
-     "b": 1
+     "b": 1,
+     "cb": "blue",
+     "wb": 2
     },
     "B2": {
      "al": "l",
@@ -1172,8 +1207,85 @@
      "bg": "blue",
      "b": 1
     },
+    "C1": {
+     "ct": "blue",
+     "wt": 2
+    },
+    "C13": {
+     "cb": "blue",
+     "wb": 2
+    },
+    "D1": {
+     "ct": "blue",
+     "wt": 2
+    },
+    "D13": {
+     "cb": "blue",
+     "wb": 2
+    },
+    "E1": {
+     "ct": "blue",
+     "wt": 2
+    },
+    "E13": {
+     "cb": "blue",
+     "wb": 2
+    },
     "F1": {
-     "wr": 0
+     "ct": "blue",
+     "wr": 2,
+     "cr": "blue",
+     "wt": 2
+    },
+    "F10": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F11": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F12": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F13": {
+     "cr": "blue",
+     "cb": "blue",
+     "wr": 2,
+     "wb": 2
+    },
+    "F2": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F3": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F4": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F5": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F6": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F7": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F8": {
+     "cr": "blue",
+     "wr": 2
+    },
+    "F9": {
+     "cr": "blue",
+     "wr": 2
     }
    }
   }
