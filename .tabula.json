@@ -9,7 +9,7 @@
  "times": {
   "Medications.csv": [
    1798032835,
-   1798039337
+   1798039366
   ],
   "Purchasing List.csv": [
    1798036938,
@@ -403,31 +403,6 @@
     "H9": {
      "lc": "#000000",
      "lw": 0
-    }
-   },
-   "charts": {
-    "2ed03234-a8e0-42c9-8702-f76d6c4539df": {
-     "type": "metric",
-     "title": "Medication Dosing",
-     "range": "A12:H12",
-     "w": 6,
-     "h": 4,
-     "o": 1,
-     "col": "accent",
-     "look": "glow",
-     "spark": "area"
-    },
-    "8b46f23f-6ff3-4f7b-b47e-98060038a128": {
-     "type": "funnel",
-     "title": "",
-     "range": "",
-     "w": 6,
-     "h": 2,
-     "o": 2,
-     "col": "accent",
-     "look": "glow",
-     "own": 1,
-     "agg": "last"
     }
    }
   },
