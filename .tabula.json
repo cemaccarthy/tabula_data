@@ -13,7 +13,7 @@
   ],
   "Purchasing List.csv": [
    1798036938,
-   1798038003
+   1798038033
   ]
  },
  "looks": {
@@ -125,6 +125,10 @@
      "own": 1,
      "data": ",Start,End\nEscitalopram,8,8\nAripiprazole,8,8\nPregabalin,,\n"
     }
+   },
+   "board": {
+    "pal": "forest",
+    "style": "minimal"
    }
   }
  }
