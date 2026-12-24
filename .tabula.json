@@ -893,32 +893,32 @@
     },
     "A1": {
      "b": 1,
-     "ct": "red",
-     "cl": "red",
      "wt": 2,
-     "wl": 2
+     "ct": "red",
+     "wl": 2,
+     "cl": "red"
     },
     "A10": {
      "wb": 2,
      "cb": "red",
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A2": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A3": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A4": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A5": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A6": {
      "wr": 1,
@@ -933,19 +933,19 @@
      "cl": "red"
     },
     "A8": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "A9": {
-     "cl": "red",
-     "wl": 2
+     "wl": 2,
+     "cl": "red"
     },
     "B": {
      "cr": "blue"
     },
     "B1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "B10": {
      "wb": 2,
@@ -963,8 +963,8 @@
      "cr": "blue"
     },
     "C1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "C10": {
      "wb": 2,
@@ -983,8 +983,8 @@
      "cr": "blue"
     },
     "D1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "D10": {
      "wb": 2,
@@ -1003,32 +1003,32 @@
      "cr": "blue"
     },
     "E1": {
-     "ct": "red",
-     "cr": "red",
      "wt": 2,
-     "wr": 2
+     "ct": "red",
+     "wr": 2,
+     "cr": "red"
     },
     "E10": {
+     "wr": 2,
      "cr": "red",
      "wb": 2,
-     "cb": "red",
-     "wr": 2
+     "cb": "red"
     },
     "E2": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     },
     "E3": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     },
     "E4": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     },
     "E5": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     },
     "E6": {
      "wr": 2,
@@ -1040,12 +1040,12 @@
      "cr": "red"
     },
     "E8": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     },
     "E9": {
-     "cr": "red",
-     "wr": 2
+     "wr": 2,
+     "cr": "red"
     }
    }
   },
@@ -1091,171 +1091,171 @@
      "b": 1
     },
     "A1": {
+     "wt": 2,
      "ct": "red",
      "wl": 2,
-     "cl": "red",
-     "wt": 2
+     "cl": "red"
     },
     "A10": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A11": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A12": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A13": {
      "bg": "blue",
-     "cb": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wb": 2,
+     "cb": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A2": {
      "bg": "blue",
-     "cl": "blue",
-     "wl": 2
+     "wl": 2,
+     "cl": "blue"
     },
     "A3": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A4": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A5": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A6": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A7": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A8": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "A9": {
      "bg": "blue",
-     "cl": "blue",
+     "ct": "blue",
      "wl": 2,
-     "ct": "blue"
+     "cl": "blue"
     },
     "B1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "B10": {
-     "bg": "blue",
      "b": 1,
+     "bg": "blue",
      "ct": "blue",
      "cl": "blue"
     },
     "B11": {
-     "bg": "blue",
      "b": 1,
+     "bg": "blue",
      "ct": "blue",
      "cl": "blue"
     },
     "B12": {
-     "bg": "blue",
      "b": 1,
+     "bg": "blue",
      "ct": "blue",
      "cl": "blue"
     },
     "B13": {
-     "bg": "blue",
      "b": 1,
-     "cb": "blue",
-     "wb": 2,
+     "bg": "blue",
      "ct": "blue",
+     "wb": 2,
+     "cb": "blue",
      "cl": "blue"
     },
     "B2": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "cl": "blue"
     },
     "B3": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B4": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B5": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B6": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B7": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B8": {
+     "b": 1,
      "al": "l",
      "bg": "blue",
-     "b": 1,
      "ct": "blue",
      "cl": "blue"
     },
     "B9": {
-     "bg": "blue",
      "b": 1,
+     "bg": "blue",
      "ct": "blue",
      "cl": "blue"
     },
     "C1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "C10": {
      "wt": 1,
@@ -1273,17 +1273,17 @@
      "cl": "blue"
     },
     "C13": {
-     "wb": 1,
      "wt": 1,
+     "wb": 1,
+     "cb": "blue",
      "wl": 2,
-     "cl": "blue",
-     "cb": "blue"
+     "cl": "blue"
     },
     "C2": {
      "wt": 1,
+     "ct": "red",
      "wl": 2,
-     "cl": "blue",
-     "ct": "red"
+     "cl": "blue"
     },
     "C3": {
      "wt": 1,
@@ -1321,87 +1321,87 @@
      "cl": "blue"
     },
     "D1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "D10": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D11": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D12": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D13": {
-     "wb": 1,
      "wt": 1,
-     "wl": 1,
-     "cb": "blue",
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wb": 1,
+     "cb": "blue",
+     "wl": 1
     },
     "D2": {
      "wt": 1,
-     "wl": 1,
      "ct": "red",
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D3": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D4": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D5": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D6": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D7": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D8": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "D9": {
      "wt": 1,
-     "wl": 1,
      "wr": 2,
-     "cr": "blue"
+     "cr": "blue",
+     "wl": 1
     },
     "E1": {
-     "ct": "red",
-     "wt": 2
+     "wt": 2,
+     "ct": "red"
     },
     "E10": {
      "wt": 1
@@ -1413,8 +1413,8 @@
      "wt": 1
     },
     "E13": {
-     "wb": 1,
      "wt": 1,
+     "wb": 1,
      "cb": "blue"
     },
     "E2": {
@@ -1443,85 +1443,85 @@
      "wt": 1
     },
     "F1": {
+     "wt": 2,
      "ct": "red",
      "wr": 2,
-     "cr": "red",
-     "wt": 2
+     "cr": "red"
     },
     "F10": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F11": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F12": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F13": {
-     "wr": 1,
-     "wb": 1,
      "wt": 1,
-     "wl": 1,
+     "wr": 1,
+     "cr": "blue",
+     "wb": 1,
      "cb": "blue",
-     "cr": "blue"
+     "wl": 1
     },
     "F2": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
+     "ct": "red",
+     "wr": 1,
      "cr": "blue",
-     "ct": "red"
+     "wl": 1
     },
     "F3": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F4": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F5": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F6": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F7": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F8": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     },
     "F9": {
-     "wr": 1,
      "wt": 1,
-     "wl": 1,
-     "cr": "blue"
+     "wr": 1,
+     "cr": "blue",
+     "wl": 1
     }
    }
   }
