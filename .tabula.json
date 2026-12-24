@@ -23,7 +23,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798085690
+   1798085714
   ]
  },
  "looks": {
@@ -1378,7 +1378,7 @@
      "ct": "red"
     },
     "D10": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1387,7 +1387,7 @@
      "cl": "purple"
     },
     "D11": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1396,7 +1396,7 @@
      "cl": "purple"
     },
     "D12": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1405,7 +1405,7 @@
      "cl": "purple"
     },
     "D13": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "wb": 2,
      "cb": "purple",
@@ -1418,14 +1418,14 @@
     "D2": {
      "wt": 2,
      "ct": "purple",
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wl": 2,
      "cl": "purple"
     },
     "D3": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1434,7 +1434,7 @@
      "cl": "purple"
     },
     "D4": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1443,7 +1443,7 @@
      "cl": "purple"
     },
     "D5": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1452,7 +1452,7 @@
      "cl": "purple"
     },
     "D6": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1461,7 +1461,7 @@
      "cl": "purple"
     },
     "D7": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1470,7 +1470,7 @@
      "cl": "purple"
     },
     "D8": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
@@ -1479,7 +1479,7 @@
      "cl": "purple"
     },
     "D9": {
-     "wr": 2,
+     "wr": 3,
      "cr": "purple",
      "bg": "purple",
      "wt": 2,
