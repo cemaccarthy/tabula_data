@@ -1088,7 +1088,8 @@
   },
   "schizoid-traits-checklist.csv": {
    "trim": {
-    "c": 6
+    "c": 6,
+    "r": 13
    },
    "head": true,
    "cols": {
