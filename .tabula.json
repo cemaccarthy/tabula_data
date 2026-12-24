@@ -12,7 +12,7 @@
  "times": {
   "Colouring.csv": [
    1798087610,
-   1798088733
+   1798088756
   ],
   "Medication.csv": [
    1798041853,
@@ -33,6 +33,9 @@
  },
  "looks": {
   "Colouring.csv": {
+   "trim": {
+    "c": 17
+   },
    "cols": {
     "*": 37.8,
     "M": 38
