@@ -23,7 +23,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798067174
+   1798085690
   ]
  },
  "looks": {
@@ -1288,146 +1288,204 @@
      "ct": "red"
     },
     "C10": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C11": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C12": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C13": {
-     "wt": 1,
-     "wb": 1,
-     "cb": "blue",
+     "wb": 2,
+     "cb": "purple",
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C2": {
-     "wt": 1,
-     "ct": "red",
+     "wt": 2,
+     "ct": "purple",
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple"
     },
     "C3": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C4": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C5": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C6": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C7": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C8": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "C9": {
-     "wt": 1,
      "wl": 2,
-     "cl": "blue"
+     "cl": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple"
     },
     "D1": {
      "wt": 2,
      "ct": "red"
     },
     "D10": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D11": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D12": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D13": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wb": 1,
-     "cb": "blue",
-     "wl": 1
+     "cr": "purple",
+     "wb": 2,
+     "cb": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D2": {
-     "wt": 1,
-     "ct": "red",
+     "wt": 2,
+     "ct": "purple",
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D3": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D4": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D5": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D6": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D7": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D8": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "D9": {
-     "wt": 1,
      "wr": 2,
-     "cr": "blue",
-     "wl": 1
+     "cr": "purple",
+     "bg": "purple",
+     "wt": 2,
+     "ct": "purple",
+     "wl": 2,
+     "cl": "purple"
     },
     "E1": {
      "wt": 2,
