@@ -23,7 +23,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798085714
+   1798085775
   ]
  },
  "looks": {
@@ -1087,10 +1087,13 @@
    }
   },
   "schizoid-traits-checklist.csv": {
+   "trim": {
+    "c": 6
+   },
    "head": true,
    "cols": {
-    "C": 541,
-    "D": 600,
+    "C": 223,
+    "D": 240,
     "E": 252,
     "F": 179
    },
