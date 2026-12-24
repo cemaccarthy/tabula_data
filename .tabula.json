@@ -28,7 +28,7 @@
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
-   1798099019
+   1798099050
   ]
  },
  "looks": {
@@ -3085,7 +3085,9 @@
      "wt": 2,
      "ct": "purple",
      "wl": 2,
-     "cl": "purple"
+     "cl": "purple",
+     "wr": 3,
+     "cr": "purple"
     },
     "D1": {
      "wt": 2,
