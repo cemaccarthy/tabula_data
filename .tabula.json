@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798482083
+   1798482087
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3149,61 +3149,61 @@
     "B10": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B11": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B12": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B13": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B14": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B15": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B16": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B17": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B18": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B19": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B2": {
@@ -3214,14 +3214,14 @@
     "B20": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B21": {
      "cb": "black",
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B22": {
@@ -3234,37 +3234,37 @@
     "B4": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B5": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B6": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B7": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B8": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B9": {
      "fg": "black",
      "bg": "yellow",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "C": {
