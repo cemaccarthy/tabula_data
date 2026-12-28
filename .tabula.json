@@ -18,7 +18,7 @@
   ],
   "Apps/Kurve (Medication Tracker)/Kurve, things to add.csv": [
    1798488471,
-   1798488514
+   1798488585
   ],
   "Colouring.csv": [
    1798087610,
@@ -112,7 +112,8 @@
   },
   "Apps/Kurve (Medication Tracker)/Kurve, things to add.csv": {
    "trim": {
-    "c": 3
+    "c": 3,
+    "r": 17
    },
    "cells": {
     "1": {
@@ -130,9 +131,73 @@
      "cr": "black",
      "cl": "black"
     },
+    "A10": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A11": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A12": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A13": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A14": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A15": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A16": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A17": {
+     "cb": "black",
+     "cl": "black",
+     "wb": 2,
+     "wl": 2
+    },
     "A2": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cl": "black",
+     "wl": 2
+    },
+    "A3": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A4": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A5": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A6": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A7": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A8": {
+     "cl": "black",
+     "wl": 2
+    },
+    "A9": {
+     "cl": "black",
+     "wl": 2
     },
     "B1": {
      "wt": 2,
@@ -140,6 +205,10 @@
      "cr": "black",
      "cl": "black",
      "b": 1
+    },
+    "B17": {
+     "cb": "black",
+     "wb": 2
     },
     "B2": {
      "wt": 2,
@@ -153,9 +222,73 @@
      "cl": "black",
      "b": 1
     },
+    "C10": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C11": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C12": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C13": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C14": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C15": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C16": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C17": {
+     "cr": "black",
+     "cb": "black",
+     "wr": 2,
+     "wb": 2
+    },
     "C2": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "black",
+     "wr": 2
+    },
+    "C3": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C4": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C5": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C6": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C7": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C8": {
+     "cr": "black",
+     "wr": 2
+    },
+    "C9": {
+     "cr": "black",
+     "wr": 2
     }
    }
   },
