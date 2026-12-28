@@ -2,4 +2,4 @@ Version,Feature,Category
 v.2.4,remove the second colour option for the icons except for capsules and bottles,UI
 v.2.5,add back the toggles for instant-release and extended-release medications,UI
 v.2.5,"make it so when a user returns from another app on ios or ipados devices, the sound is still there when a user returns",
-v.2.5,,
+v.2.5,make the app play sound on safari so that audio in picutre-in-picture mode can still play,
