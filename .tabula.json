@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481767
+   1798481807
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2797,12 +2797,15 @@
    }
   },
   "Things to fix in Med Tracker.csv": {
+   "trim": {
+    "r": 21
+   },
    "cols": {
     "A": 227,
     "B": 134,
     "C": 1144,
     "D": 1144,
-    "F": 212,
+    "F": 249,
     "G": 387
    },
    "rows": {
@@ -3139,61 +3142,51 @@
      "al": "c"
     },
     "B10": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B11": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B12": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B13": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B14": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B15": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B16": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B17": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B18": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B19": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
@@ -3204,13 +3197,11 @@
      "ct": "black"
     },
     "B20": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B21": {
-     "b": 0,
      "cb": "black",
      "ct": "black",
      "fg": "black",
@@ -3220,42 +3211,35 @@
      "b": 0
     },
     "B3": {
-     "b": 0,
      "cr": "blue",
      "fg": "black"
     },
     "B4": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B5": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B6": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B7": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B8": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
     },
     "B9": {
-     "b": 0,
      "cr": "blue",
      "ct": "black",
      "fg": "black"
