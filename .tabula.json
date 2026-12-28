@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798501831
+   1798501882
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3165,6 +3165,9 @@
    }
   },
   "Personal/Electronic Equipment to Buy.csv": {
+   "cols": {
+    "A": 126
+   },
    "cells": {
     "2": {
      "fg": "black"
