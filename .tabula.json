@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798482103
+   1798482128
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2980,52 +2980,62 @@
     "A10": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A11": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A12": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A13": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A14": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A15": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A16": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A17": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A18": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A19": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A2": {
      "cb": "black",
@@ -3035,13 +3045,15 @@
     "A20": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A21": {
      "b": 0,
      "cb": "black",
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A22": {
      "b": 0
@@ -3104,7 +3116,8 @@
     "A4": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A40": {
      "b": 0
@@ -3121,27 +3134,32 @@
     "A5": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A6": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A7": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A8": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "A9": {
      "b": 0,
      "ct": "black",
-     "cr": "red"
+     "cr": "red",
+     "fg": "red"
     },
     "B": {
      "al": "c"
