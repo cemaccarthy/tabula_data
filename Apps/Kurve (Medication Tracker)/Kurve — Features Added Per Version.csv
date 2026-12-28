@@ -18,6 +18,6 @@ v.2.2,"the app's theme can be changed from light to dark, automatically in conco
 v.2.2,the app's settings button has moved next to the sound button,UI
 v.2.3,new medication icons have been added,icons
 v.2.4,"which medication icons tha can be stylized using two colours has been reduced to 3 (capsule, inhaler, cream) ",aesthetics
-v.2.5,sound profile of the app has been updated (more resilent ,
+v.2.5,"sound profile of the app has been updated (more consistant sound even after the app is left, picture-in-picture support). ",sound
 v.2.5,,
 v.2.5,,
