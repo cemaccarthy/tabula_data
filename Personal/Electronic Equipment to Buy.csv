@@ -1,7 +1,7 @@
-Device,Raspberry Pi CM5
-Price,$433.40 CAD
-CPU,BCM2712 · 4× Cortex-A76 @ 2.4GHz
-RAM,16 GB
-On-Board eMMC,"0 GB (""Lite"")"
-WiFi,2.4/5.0 GHz (802.11ac)
-Bluetooth,Bluetooth 5.0 / BLE
+Device,Raspberry Pi CM5,,Device,Argon One Up
+Price,$433.40 CAD,,Price,
+CPU,BCM2712 · 4× Cortex-A76 @ 2.4GHz,,,
+RAM,16 GB,,,
+On-Board eMMC,"0 GB (""Lite"")",,,
+WiFi,2.4/5.0 GHz (802.11ac),,,
+Bluetooth,Bluetooth 5.0 / BLE,,,
