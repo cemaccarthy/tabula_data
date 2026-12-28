@@ -14,7 +14,7 @@
  "times": {
   "Apps/Kurve (Medication Tracker)/Kurve — Features Added Per Version.csv": [
    1798483088,
-   1798483201
+   1798483236
   ],
   "Apps/Kurve (Medication Tracker)/Things to fix in Med Tracker.csv": [
    1798477809,
@@ -57,31 +57,51 @@
     },
     "A": {
      "cl": "black",
-     "wl": 3
-    },
-    "A1": {
-     "wt": 3,
-     "wb": 3,
+     "wl": 1,
+     "wt": 1,
+     "wb": 1,
+     "wr": 1,
      "ct": "black",
      "cb": "black",
-     "wl": 3
-    },
-    "B1": {
-     "wt": 3,
-     "wb": 3,
-     "ct": "black",
-     "cb": "black"
-    },
-    "C": {
-     "wr": 3,
      "cr": "black"
     },
-    "C1": {
-     "wt": 3,
-     "wb": 3,
+    "A1": {
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "wr": 1
+    },
+    "B": {
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "wr": 1,
      "ct": "black",
      "cb": "black",
-     "wr": 3
+     "cl": "black",
+     "cr": "black"
+    },
+    "B1": {
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "wr": 1
+    },
+    "C": {
+     "wr": 2,
+     "cr": "black",
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "ct": "black",
+     "cb": "black",
+     "cl": "black"
+    },
+    "C1": {
+     "wt": 1,
+     "wb": 1,
+     "wl": 1,
+     "wr": 2
     }
    }
   },
