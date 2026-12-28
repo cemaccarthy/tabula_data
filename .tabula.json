@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798482128
+   1798482167
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3613,80 +3613,99 @@
     },
     "F10": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F11": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F12": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F13": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F14": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F15": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F16": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F17": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F18": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F19": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F20": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F21": {
      "cb": "black",
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F3": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F4": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F5": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F6": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F7": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F8": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "F9": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "al": "c"
     },
     "G": {
      "wt": 2,
@@ -3753,7 +3772,8 @@
     },
     "G3": {
      "cl": "blue",
-     "cr": "blue"
+     "cr": "blue",
+     "al": "c"
     },
     "G4": {
      "cl": "blue",
