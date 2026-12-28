@@ -11,3 +11,4 @@ v.2.1,"app name changed to ""Kurve""",aesthetics
 v.2.1,repository hosting the web app change to https://github.com/cemaccarthy/Kurve,backend
 v.2.1,"new modern UI aesthetics implemented, stil with a bauhaus feel (currently dark-mode only)",aesthetics
 v.2.1,ability to save up to 5 repositories within the app is added,data
+v.2.2,,aesthetics
