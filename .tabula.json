@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481657
+   1798481674
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3565,8 +3565,80 @@
      "cb": "black",
      "b": 1
     },
+    "F10": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F11": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F12": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F13": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F14": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F15": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F16": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F17": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F18": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F19": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F20": {
+     "wt": 2,
+     "ct": "black"
+    },
     "F21": {
      "cb": "black",
+     "wt": 2,
+     "ct": "black"
+    },
+    "F3": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F4": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F5": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F6": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F7": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F8": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "F9": {
      "wt": 2,
      "ct": "black"
     },
@@ -3574,40 +3646,62 @@
      "b": 1
     },
     "G10": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G11": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G12": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G13": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G14": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G15": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G16": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G17": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G18": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G19": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G2": {
      "cr": "black"
     },
     "G20": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G21": {
      "cr": "black",
@@ -3616,25 +3710,39 @@
      "ct": "black"
     },
     "G3": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G4": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G5": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G6": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G7": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G8": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     },
     "G9": {
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "ct": "black"
     }
    },
    "merges": {
