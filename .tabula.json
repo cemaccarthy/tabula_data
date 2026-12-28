@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481565
+   1798481603
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3474,13 +3474,15 @@
     },
     "E2": {
      "wt": -1,
-     "wr": -1,
      "wb": -1,
-     "wl": -1
+     "cl": "black",
+     "cr": "black"
     },
     "F1": {
      "ct": "black",
-     "cr": "black"
+     "cr": "black",
+     "cb": "black",
+     "b": 1
     },
     "F10": {
      "cl": "black"
@@ -3539,6 +3541,9 @@
     },
     "F9": {
      "cl": "black"
+    },
+    "G1": {
+     "b": 1
     },
     "G10": {
      "cr": "black"
