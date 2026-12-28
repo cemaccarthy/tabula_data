@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481982
+   1798482036
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3149,52 +3149,62 @@
     "B10": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B11": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B12": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B13": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B14": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B15": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B16": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B17": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B18": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B19": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B2": {
      "cb": "black",
@@ -3204,50 +3214,59 @@
     "B20": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B21": {
      "cb": "black",
      "ct": "black",
      "fg": "black",
-     "cr": "blue"
+     "cr": "blue",
+     "bg": "yellow"
     },
     "B22": {
      "b": 0
     },
     "B3": {
      "cr": "blue",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B4": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B5": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B6": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B7": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B8": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "B9": {
      "cr": "blue",
      "ct": "black",
-     "fg": "black"
+     "fg": "black",
+     "bg": "yellow"
     },
     "C": {
      "al": "c"
@@ -3631,6 +3650,16 @@
      "wt": 2,
      "ct": "black"
     },
+    "G": {
+     "wt": 2,
+     "wb": 2,
+     "ct": "black",
+     "cb": "black"
+    },
+    "G1": {
+     "wt": 3,
+     "ct": 0
+    },
     "G10": {
      "cl": "blue",
      "cr": "blue"
@@ -3681,7 +3710,8 @@
     },
     "G21": {
      "cl": "blue",
-     "cr": "blue"
+     "cr": "blue",
+     "wb": 3
     },
     "G3": {
      "cl": "blue",
@@ -3689,7 +3719,9 @@
     },
     "G4": {
      "cl": "blue",
-     "cr": "blue"
+     "cr": "blue",
+     "wb": 3,
+     "cb": 0
     },
     "G5": {
      "cl": "blue",
