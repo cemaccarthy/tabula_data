@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481390
+   1798481417
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2964,8 +2964,6 @@
     "A1": {
      "wt": 3,
      "ct": "black",
-     "wb": 2,
-     "cb": "black",
      "wl": 3
     },
     "A10": {
@@ -3049,11 +3047,13 @@
      "wl": 3
     },
     "A2": {
-     "wb": 2,
+     "wb": 3,
      "cb": "black",
      "cr": "red",
      "wr": 1,
-     "wl": 3
+     "wl": 3,
+     "wt": 3,
+     "ct": "black"
     },
     "A20": {
      "b": 0,
@@ -3277,10 +3277,12 @@
      "fg": "black"
     },
     "B2": {
-     "wb": 2,
+     "wb": 3,
      "cb": "black",
      "cr": "black",
-     "wr": 2
+     "wr": 2,
+     "wt": 3,
+     "ct": "black"
     },
     "B20": {
      "b": 0,
@@ -3361,8 +3363,6 @@
     "C1": {
      "wt": 3,
      "ct": "black",
-     "wb": 2,
-     "cb": "black",
      "wr": 3,
      "cr": "black"
     },
@@ -3437,10 +3437,12 @@
      "cr": "red"
     },
     "C2": {
-     "wb": 2,
+     "wb": 3,
      "cb": "black",
      "wr": 1,
-     "cr": "red"
+     "cr": "red",
+     "wt": 3,
+     "ct": "black"
     },
     "C20": {
      "b": 0,
@@ -3581,10 +3583,12 @@
      "cr": "black"
     },
     "D2": {
-     "wb": 2,
+     "wb": 3,
      "cb": "black",
      "wr": 3,
-     "cr": "black"
+     "cr": "black",
+     "wt": 3,
+     "ct": "black"
     },
     "D20": {
      "b": 0,
