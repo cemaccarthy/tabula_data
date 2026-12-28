@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798477946
+   1798478001
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2798,7 +2798,6 @@
   },
   "Things to fix in Med Tracker.csv": {
    "head": true,
-   "side": 1,
    "cols": {
     "A": 131
    },
@@ -2931,9 +2930,6 @@
     },
     "43": {
      "b": 1
-    },
-    "A": {
-     "bg": "red"
     },
     "A2": {
      "b": 0
