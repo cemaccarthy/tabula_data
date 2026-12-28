@@ -14,7 +14,7 @@
  "times": {
   "Apps/Kurve (Medication Tracker)/Kurve — Features Added Per Version.csv": [
    1798483088,
-   1798494743
+   1798501431
   ],
   "Apps/Kurve (Medication Tracker)/Kurve, things to add.csv": [
    1798488471,
@@ -72,7 +72,8 @@
     },
     "A1": {
      "wt": 2,
-     "wl": 2
+     "wl": 2,
+     "fg": "black"
     },
     "A2": {
      "wt": 2
@@ -87,7 +88,8 @@
     },
     "B1": {
      "wt": 2,
-     "cl": "black"
+     "cl": "black",
+     "fg": "black"
     },
     "B2": {
      "wt": 2
@@ -103,7 +105,8 @@
     "C1": {
      "wt": 2,
      "wr": 2,
-     "cl": "black"
+     "cl": "black",
+     "fg": "black"
     },
     "C2": {
      "wt": 2
