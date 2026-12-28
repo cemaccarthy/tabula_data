@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481145
+   1798481170
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3489,101 +3489,141 @@
     "D10": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D11": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D12": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D13": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D14": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D15": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D16": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D17": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D18": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D19": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D2": {
      "wb": 2,
-     "cb": "black"
+     "cb": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D20": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D21": {
      "b": 0,
      "wb": 2,
      "cb": "black",
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D3": {
-     "b": 0
+     "b": 0,
+     "wr": 2,
+     "cr": "black"
     },
     "D4": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D5": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D6": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D7": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D8": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "D9": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "E1": {
      "wl": -1,
@@ -3592,103 +3632,83 @@
      "bg": 0
     },
     "E10": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E11": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E12": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E13": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E14": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E15": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E16": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E17": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E18": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E19": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E2": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E20": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E21": {
-     "wl": -1,
      "wt": -1,
      "wr": -1,
      "wb": -1
     },
     "E3": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E4": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E5": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E6": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E7": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E8": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     },
     "E9": {
-     "wl": -1,
      "wt": -1,
      "wr": -1
     }
