@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798481674
+   1798481724
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2802,7 +2802,7 @@
     "B": 134,
     "C": 1144,
     "D": 1144,
-    "F": 541
+    "F": 184
    },
    "rows": {
     "3": 143,
@@ -3567,80 +3567,102 @@
     },
     "F10": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F11": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F12": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F13": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F14": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F15": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F16": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F17": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F18": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F19": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
+    },
+    "F2": {
+     "cr": "green"
     },
     "F20": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F21": {
      "cb": "black",
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F3": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F4": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F5": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F6": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F7": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F8": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "F9": {
      "wt": 2,
-     "ct": "black"
+     "ct": "black",
+     "cr": "green"
     },
     "G1": {
      "b": 1
