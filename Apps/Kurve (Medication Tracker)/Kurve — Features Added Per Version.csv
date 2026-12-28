@@ -7,7 +7,7 @@ Alpha,an icon is chosen to represent the web-app,icons
 Alpha,sound-effects are added,core-features
 v.2.0,"saved medications are recorded differently, allowing multiple saves for the same medication",core-features
 v.2.0,version numbers have been added to the app,aesthetics
-v.2.1,"name changed to ""Kurve""",
-v.2.1,repository hosting the web app change to https://github.com/cemaccarthy/Kurve,
-v.2.1,"new modern UI aesthetics implemented, stil with a bauhaus feel (currently dark-mode only)",
-v.2.1,,
+v.2.1,"app name changed to ""Kurve""",aesthetics
+v.2.1,repository hosting the web app change to https://github.com/cemaccarthy/Kurve,backend
+v.2.1,"new modern UI aesthetics implemented, stil with a bauhaus feel (currently dark-mode only)",aesthetics
+v.2.1,ability to save up to 5 repositories within the app is added,data
