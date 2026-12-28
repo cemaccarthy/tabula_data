@@ -3,4 +3,5 @@ Alpha,ability to add multiple medications to be tracked,core-feature
 Alpha,"added decimal, 12-hour, and 24-hour time",core-features
 Alpha,"added routes of administration, ",core-features
 Alpha,added graphs that track along with the medication's injestion,core-features
-Alpha,,
+Alpha,an icon is chosen to represent the web-app,icon
+Alpha,sound-effects are added,
