@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798482167
+   1798482183
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -3718,57 +3718,68 @@
      "ct": 0
     },
     "G10": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G11": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G12": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G13": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G14": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G15": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G16": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G17": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G18": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G19": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G2": {
      "cl": "blue",
      "cr": "blue"
     },
     "G20": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G21": {
-     "cl": "blue",
      "cr": "blue",
-     "wb": 3
+     "cl": "blue",
+     "al": "c"
     },
     "G3": {
      "cl": "blue",
@@ -3776,30 +3787,34 @@
      "al": "c"
     },
     "G4": {
-     "cl": "blue",
      "cr": "blue",
-     "wb": 3,
-     "cb": 0
+     "cl": "blue",
+     "al": "c"
     },
     "G5": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G6": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G7": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G8": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "G9": {
+     "cr": "blue",
      "cl": "blue",
-     "cr": "blue"
+     "al": "c"
     },
     "H10": {
      "cr": "black",
