@@ -2941,12 +2941,12 @@
      "al": "c"
     },
     "A1": {
-     "ct": "black",
-     "cb": "black",
-     "cl": "black",
      "wt": 2,
+     "ct": "black",
      "wb": 2,
-     "wl": 2
+     "cb": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "A10": {
      "b": 0
@@ -3138,12 +3138,12 @@
      "al": "c"
     },
     "C1": {
-     "ct": "black",
-     "cr": "black",
-     "cb": "black",
      "wt": 2,
+     "ct": "black",
      "wr": 2,
-     "wb": 2
+     "cr": "black",
+     "wb": 2,
+     "cb": "black"
     },
     "D": {
      "al": "c"
