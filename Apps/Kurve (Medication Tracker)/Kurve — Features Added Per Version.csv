@@ -9,4 +9,5 @@ v.2.0,"saved medications are recorded differently, allowing multiple saves for t
 v.2.0,version numbers have been added to the app,aesthetics
 v.2.1,"name changed to ""Kurve""",
 v.2.1,repository hosting the web app change to https://github.com/cemaccarthy/Kurve,
+v.2.1,"new modern UI aesthetics implemented, stil with a bauhaus feel (currently dark-mode only)",
 v.2.1,,
