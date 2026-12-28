@@ -29,7 +29,7 @@
   ],
   "Things to fix in Med Tracker.csv": [
    1798477809,
-   1798480921
+   1798480962
   ],
   "schizoid-traits-checklist.csv": [
    1798061757,
@@ -2972,68 +2972,94 @@
     "A10": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A11": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A12": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A13": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A14": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A15": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A16": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A17": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A18": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A19": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A2": {
      "wb": 2,
-     "cb": "black"
+     "cb": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A20": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A21": {
      "b": 0,
      "wb": 2,
      "cb": "black",
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "wr": 1,
+     "cr": "red"
     },
     "A22": {
      "b": 0
@@ -3060,7 +3086,9 @@
      "b": 0
     },
     "A3": {
-     "b": 0
+     "b": 0,
+     "cr": "red",
+     "wr": 1
     },
     "A30": {
      "b": 0
@@ -3095,7 +3123,9 @@
     "A4": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A40": {
      "b": 0
@@ -3112,27 +3142,37 @@
     "A5": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A6": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A7": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A8": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "A9": {
      "b": 0,
      "wt": 1,
-     "ct": "black"
+     "ct": "black",
+     "cr": "red",
+     "wr": 1
     },
     "B": {
      "al": "c"
@@ -3223,7 +3263,6 @@
     "B21": {
      "b": 0,
      "wb": 2,
-     "wl": 2,
      "cb": "black",
      "wt": 1,
      "ct": "black"
