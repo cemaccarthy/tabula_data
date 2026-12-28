@@ -1,4 +1,4 @@
 Version Number,,Fixes,
 Previous Version,New Version,Implemented in Current Version,To-Be Implemented in Future Versions
-No previous version number,v.2.0,,"Update the apps name from ""Med Tracker"" to ""Kurve"". Add the moto ""Zustand über Zeit"" underneath the title with a small English translation underneath for the German, ""State over Time. "
+No previous version number,v.2.0,"Saved medications are now identified by name + release profile + route together, so formulations like dextroamphetamine IR and ER, or oral vs. sublingual, can coexist in the saved list.","Update the apps name from ""Med Tracker"" to ""Kurve"". Add the moto ""Zustand über Zeit"" underneath the title with a small English translation underneath for the German, ""State over Time. "
 v.2.0,v.2.1,,
