@@ -1,4 +1,4 @@
 Version,Feature,Category
 Alpha,ability to add multiple medications to be tracked,core-feature
-Alpha,"Added decimal, 12-hour, and 24-hour time",core-features
-Alpha,,
+Alpha,"added decimal, 12-hour, and 24-hour time",core-features
+Alpha,"added routes of administration, ",core-features
