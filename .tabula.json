@@ -18,7 +18,7 @@
   ],
   "Apps/Kurve (Medication Tracker)/Kurve, things to add.csv": [
    1798488471,
-   1798488471
+   1798488514
   ],
   "Colouring.csv": [
    1798087610,
@@ -107,6 +107,55 @@
     },
     "C2": {
      "wt": 2
+    }
+   }
+  },
+  "Apps/Kurve (Medication Tracker)/Kurve, things to add.csv": {
+   "trim": {
+    "c": 3
+   },
+   "cells": {
+    "1": {
+     "bg": "red",
+     "wt": -1,
+     "wr": -1,
+     "wb": -1,
+     "wl": -1
+    },
+    "A1": {
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black"
+    },
+    "A2": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "B1": {
+     "wt": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black",
+     "b": 1
+    },
+    "B2": {
+     "wt": 2,
+     "ct": "black"
+    },
+    "C1": {
+     "wt": 2,
+     "wr": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black",
+     "b": 1
+    },
+    "C2": {
+     "wt": 2,
+     "ct": "black"
     }
    }
   },
