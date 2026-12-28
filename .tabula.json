@@ -8,6 +8,7 @@
   "Colouring.csv": -7,
   "Medication.csv": -3,
   "Mental Illnesses I May Have.csv": -4,
+  "Personal/Electronic Equipment to Buy.csv": -11,
   "Products to Purchase.csv": -6,
   "schizoid-traits-checklist.csv": -5
  },
@@ -31,6 +32,10 @@
   "Mental Illnesses I May Have.csv": [
    1798057993,
    1798066752
+  ],
+  "Personal/Electronic Equipment to Buy.csv": [
+   1798501489,
+   1798501521
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3156,6 +3161,15 @@
     "E9": {
      "wr": 2,
      "cr": "red"
+    }
+   }
+  },
+  "Personal/Electronic Equipment to Buy.csv": {
+   "cells": {
+    "1": {
+     "bg": "green",
+     "fg": "black",
+     "b": 1
     }
    }
   },
