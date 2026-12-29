@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798502464
+   1798502490
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3194,11 +3194,13 @@
      "cl": "black",
      "wl": 2,
      "wr": 2,
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "wb": 2,
+     "cb": "black"
     },
     "A3": {
      "b": 1,
-     "ct": "black",
      "cl": "black",
      "wl": 2,
      "wr": 2,
@@ -3248,10 +3250,12 @@
     "B2": {
      "ct": "black",
      "wr": 2,
-     "cr": "black"
+     "cr": "black",
+     "wt": 2,
+     "wb": 2,
+     "cb": "black"
     },
     "B3": {
-     "ct": "black",
      "wr": 2,
      "cr": "black"
     },
