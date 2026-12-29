@@ -5,6 +5,6 @@ CPU,BCM2712 · 4× Cortex-A76 @ 2.4GHz,,Display,"14-inch IPS, 1920×1200 @ 60Hz"
 RAM,16 GB,,Aspect Ratio,16:10
 On-Board eMMC,"0 GB (""Lite"")",,Brightness,~250 nits (reported)
 WiFi,2.4/5.0 GHz (802.11ac),,Keyboard,Backlit
-Bluetooth,Bluetooth 5.0 / BLE,,Trackpad,
+Bluetooth,Bluetooth 5.0 / BLE,,Trackpad,Integrated
 ,,,Camera ,
 ,,,Audio,
