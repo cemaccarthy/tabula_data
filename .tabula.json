@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798502735
+   1798502791
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3297,7 +3297,11 @@
     "E1": {
      "b": 1
     },
-    "E5": {
+    "E3": {
+     "fg": "black"
+    },
+    "E4": {
+     "fg": 0,
      "al": "l"
     }
    }
