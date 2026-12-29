@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798502593
+   1798502614
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3199,46 +3199,46 @@
      "wb": 2,
      "cb": "black"
     },
+    "A3": {
+     "b": 1,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black",
+     "cl": "black"
+    },
     "A4": {
      "b": 1,
-     "cl": "black",
-     "wl": 2,
      "wr": 2,
-     "cr": "black"
+     "wl": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black"
     },
     "A5": {
      "b": 1,
-     "ct": "black",
-     "cl": "black",
-     "wl": 2,
      "wr": 2,
-     "cr": "black"
+     "wl": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black"
     },
     "A6": {
      "b": 1,
-     "ct": "black",
-     "cl": "black",
-     "wl": 2,
      "wr": 2,
-     "cr": "black"
+     "wl": 2,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black"
     },
     "A7": {
      "b": 1,
-     "ct": "black",
-     "cl": "black",
-     "wl": 2,
      "wr": 2,
-     "cr": "black"
-    },
-    "A8": {
-     "b": 1,
-     "ct": "black",
-     "cb": "black",
-     "cl": "black",
      "wb": 2,
      "wl": 2,
-     "wr": 2,
-     "cr": "black"
+     "ct": "black",
+     "cr": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "B1": {
      "b": 1,
@@ -3255,31 +3255,33 @@
      "wb": 2,
      "cb": "black"
     },
-    "B4": {
+    "B3": {
+     "fg": "black",
      "wr": 2,
+     "cr": "black"
+    },
+    "B4": {
+     "fg": 0,
+     "wr": 2,
+     "ct": "black",
      "cr": "black"
     },
     "B5": {
-     "ct": "black",
      "wr": 2,
+     "ct": "black",
      "cr": "black"
     },
     "B6": {
-     "ct": "black",
      "wr": 2,
+     "ct": "black",
      "cr": "black"
     },
     "B7": {
-     "ct": "black",
      "wr": 2,
-     "cr": "black"
-    },
-    "B8": {
+     "wb": 2,
      "ct": "black",
-     "wr": 2,
      "cr": "black",
-     "cb": "black",
-     "wb": 2
+     "cb": "black"
     },
     "C": {
      "wt": -1,
