@@ -1,6 +1,7 @@
 Device,Raspberry Pi CM5,,Device,Argon One Up
 Price,$433.40 CAD,,Price,"$1,025.00 CAD"
-CPU,BCM2712 · 4× Cortex-A76 @ 2.4GHz,,Display,
+,,,Field,Spec
+CPU,BCM2712 · 4× Cortex-A76 @ 2.4GHz,,Display,"14-inch IPS, 1920×1200 @ 60Hz"
 RAM,16 GB,,Aspect Ratio,
 On-Board eMMC,"0 GB (""Lite"")",,Brightness,
 WiFi,2.4/5.0 GHz (802.11ac),,Keyboard,
