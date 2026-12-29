@@ -19,5 +19,5 @@ Bluetooth,Bluetooth 5.0 / BLE,,Trackpad,Integrated
 ,,,Cooling,Built-in fan + Argon THRML heatsink
 ,,,Material,Full aluminum
 ,,,OS Support,"Raspberry Pi OS, Ubuntu, Debian flavors"
-,,,Included In Shell,
+,,,Included In Shell,40-pin GPIO module
 ,,,Not Included,
