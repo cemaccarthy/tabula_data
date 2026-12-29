@@ -9,7 +9,7 @@ Bluetooth,Bluetooth 5.0 / BLE,,Keyboard,Backlit
 ,,,Camera ,2.0MP 1080p front-facing
 ,,,Audio,Dual microphones + stereo speakers
 ,,,USB-A,2× USB 3.1 Gen 1
-,,,USB-C,
+,,,USB-C,2× USB-C (PD + OTG; one supports GPIO adapter)
 ,,,Video Out,
 ,,,Wireless,
 ,,,GPIO,
