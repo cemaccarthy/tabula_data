@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798502370
+   1798502464
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3168,56 +3168,124 @@
    "cols": {
     "A": 126,
     "B": 276,
+    "D": 115,
     "E": 123
    },
    "cells": {
     "3": {
      "fg": "black"
     },
+    "A": {
+     "bg": "green",
+     "fg": "black"
+    },
     "A1": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cl": "black",
+     "wt": 2,
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A2": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cl": "black",
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A3": {
      "b": 1,
-     "fg": 0
+     "ct": "black",
+     "cl": "black",
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A4": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cl": "black",
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A5": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cl": "black",
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A6": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cl": "black",
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "A7": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "cb": "black",
+     "cl": "black",
+     "wb": 2,
+     "wl": 2,
+     "wr": 2,
+     "cr": "black"
     },
     "B1": {
-     "b": 1
+     "b": 1,
+     "ct": "black",
+     "wr": 2,
+     "cr": "black",
+     "wt": 2
     },
-    "D1": {
-     "b": 1
+    "B2": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
-    "D2": {
-     "b": 1
+    "B3": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
-    "D3": {
-     "b": 1
+    "B4": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
-    "D4": {
-     "b": 1
+    "B5": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
-    "D5": {
-     "b": 1
+    "B6": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black"
     },
-    "D6": {
-     "b": 1
+    "B7": {
+     "ct": "black",
+     "wr": 2,
+     "cr": "black",
+     "cb": "black",
+     "wb": 2
     },
-    "D7": {
+    "C": {
+     "wt": -1,
+     "wb": -1,
+     "wl": -1,
+     "wr": -1
+    },
+    "D": {
+     "bg": "green",
+     "fg": "black",
      "b": 1
     },
     "E1": {
