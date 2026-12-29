@@ -8,7 +8,7 @@
   "Colouring.csv": -7,
   "Medication.csv": -3,
   "Mental Illnesses I May Have.csv": -4,
-  "Personal/Electronic Equipment to Buy.csv": -11,
+  "Personal/Argon One Up + RP CM5 Spec Sheet.csv": -11,
   "Products to Purchase.csv": -6,
   "schizoid-traits-checklist.csv": -5
  },
@@ -33,7 +33,7 @@
    1798057993,
    1798066752
   ],
-  "Personal/Electronic Equipment to Buy.csv": [
+  "Personal/Argon One Up + RP CM5 Spec Sheet.csv": [
    1798501489,
    1798503139
   ],
@@ -3164,7 +3164,7 @@
     }
    }
   },
-  "Personal/Electronic Equipment to Buy.csv": {
+  "Personal/Argon One Up + RP CM5 Spec Sheet.csv": {
    "trim": {
     "c": 5,
     "r": 23
