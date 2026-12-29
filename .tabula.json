@@ -35,7 +35,7 @@
   ],
   "Personal/Electronic Equipment to Buy.csv": [
    1798501489,
-   1798503081
+   1798503094
   ],
   "Products to Purchase.csv": [
    1798069597,
@@ -3465,7 +3465,7 @@
     "D10": {
      "wl": 2,
      "cl": "black",
-     "wt": 1,
+     "wt": 2,
      "ct": "black",
      "wr": 2,
      "cr": "black"
@@ -3650,7 +3650,7 @@
     "E10": {
      "wr": 2,
      "cr": "black",
-     "wt": 1,
+     "wt": 2,
      "ct": "black"
     },
     "E11": {
