@@ -36,7 +36,7 @@
   ],
   "My Medications 2.csv": [
    1798619331,
-   1798626169
+   1798626234
   ],
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": [
    1798501489,
@@ -3170,7 +3170,10 @@
    }
   },
   "My Medications 2.csv": {
-   "head": 2
+   "head": 2,
+   "merges": {
+    "A1": "C1"
+   }
   },
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": {
    "trim": {
