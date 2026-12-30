@@ -8,7 +8,6 @@
   "Colouring.csv": -7,
   "Medication.csv": -3,
   "Mental Illnesses I May Have.csv": -4,
-  "My Medications 2.csv": -12,
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": -11,
   "Products to Purchase.csv": -6,
   "schizoid-traits-checklist.csv": -5
@@ -33,10 +32,6 @@
   "Mental Illnesses I May Have.csv": [
    1798057993,
    1798066752
-  ],
-  "My Medications 2.csv": [
-   1798619331,
-   1798626357
   ],
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": [
    1798501489,
@@ -3167,13 +3162,6 @@
      "wr": 2,
      "cr": "red"
     }
-   }
-  },
-  "My Medications 2.csv": {
-   "head": 2,
-   "merges": {
-    "A1": "C1",
-    "D1": "G1"
    }
   },
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": {
