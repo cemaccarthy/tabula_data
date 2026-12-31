@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798681805
+   1798681816
   ],
   "Medication.csv": [
    1798041853,
@@ -2184,12 +2184,13 @@
      "cl": "black"
     },
     "A2": {
-     "b": 1,
      "ct": "black",
      "wb": 1,
      "cb": "black",
      "cl": "black",
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "A3": {
      "b": 1,
@@ -2269,7 +2270,9 @@
      "cl": "black"
     },
     "B2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "B3": {
      "b": 1,
@@ -2352,7 +2355,9 @@
      "wb": 1,
      "cb": "black",
      "cl": "black",
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "C3": {
      "b": 1,
@@ -2406,7 +2411,9 @@
      "cl": "black"
     },
     "D2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "D3": {
      "bg": "purple",
@@ -2451,7 +2458,9 @@
      "cl": "black"
     },
     "E2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "E3": {
      "b": 1,
@@ -2515,7 +2524,9 @@
      "cl": "black"
     },
     "F2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "F3": {
      "b": 1,
@@ -2572,7 +2583,9 @@
      "cl": "black"
     },
     "G2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "G3": {
      "b": 1,
@@ -2636,7 +2649,9 @@
      "cl": "black"
     },
     "H2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "H3": {
      "b": 1,
@@ -2697,7 +2712,9 @@
      "cr": "black",
      "cb": "black",
      "cl": "black",
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "I3": {
      "b": 1,
@@ -2760,7 +2777,9 @@
      "cl": "black"
     },
     "J2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "J3": {
      "b": 1,
@@ -2817,7 +2836,9 @@
      "cl": "black"
     },
     "K2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "K3": {
      "b": 1,
@@ -2880,7 +2901,9 @@
      "cl": "black"
     },
     "L2": {
-     "bg": "green"
+     "bg": "green",
+     "b": 1,
+     "fg": "black"
     },
     "L3": {
      "b": 1,
