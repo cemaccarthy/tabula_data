@@ -29,7 +29,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798701955
+   1798701980
   ],
   "Medication.csv": [
    1798041853,
@@ -2169,6 +2169,18 @@
     "M": 244
    },
    "cells": {
+    "1": {
+     "wl": 2,
+     "wr": 2,
+     "wt": 2,
+     "wb": 2
+    },
+    "2": {
+     "wl": 2,
+     "wr": 2,
+     "wt": 2,
+     "wb": 2
+    },
     "A1": {
      "b": 1,
      "al": "c",
@@ -2176,9 +2188,7 @@
      "ct": "black",
      "cr": "black",
      "cb": "black",
-     "cl": "black",
-     "wl": 2,
-     "wr": 2
+     "cl": "black"
     },
     "A10": {
      "b": 1,
@@ -2257,10 +2267,8 @@
      "al": "c",
      "bg": "green",
      "fg": "black",
-     "wb": 1,
      "cb": "black",
-     "cl": "black",
-     "wl": 2
+     "cl": "black"
     },
     "A20": {
      "b": 1,
@@ -2556,8 +2564,6 @@
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "wt": 2,
-     "ct": "black",
      "wr": 2,
      "cr": "black",
      "wl": -1,
@@ -2678,11 +2684,8 @@
      "al": "c",
      "bg": "green",
      "fg": "black",
-     "wb": 1,
      "cb": "black",
-     "wl": 2,
      "cl": "black",
-     "wr": 2,
      "cr": "black"
     },
     "C20": {
@@ -3275,7 +3278,6 @@
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "ct": "black",
      "cr": "black",
      "wl": -1,
      "cl": "black"
@@ -3616,7 +3618,6 @@
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "ct": "black",
      "cr": "black",
      "wl": -1,
      "cl": "black"
@@ -3729,8 +3730,7 @@
      "bg": "green",
      "fg": "black",
      "cr": "black",
-     "cb": "black",
-     "wr": 2
+     "cb": "black"
     },
     "I20": {
      "b": 1,
@@ -3963,7 +3963,6 @@
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "ct": "black",
      "cr": "black",
      "wl": -1,
      "cl": "black"
@@ -4287,7 +4286,6 @@
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "ct": "black",
      "cr": "black",
      "wl": -1,
      "cl": "black"
@@ -4382,9 +4380,6 @@
      "cr": "black",
      "cl": "black"
     },
-    "M2": {
-     "wt": -1
-    },
     "M20": {
      "ct": "black",
      "cr": "black",
@@ -4435,9 +4430,6 @@
      "wt": -1,
      "wr": -1,
      "wl": -1
-    },
-    "M3": {
-     "wt": -1
     },
     "M30": {
      "wt": -1,
