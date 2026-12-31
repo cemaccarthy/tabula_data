@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798679380
+   1798679390
   ],
   "Medication.csv": [
    1798041853,
@@ -2413,7 +2413,10 @@
     "E10": {
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E2": {
      "ct": "black",
@@ -2421,35 +2424,57 @@
      "cl": "black",
      "cr": "black",
      "bg": "purple",
-     "fg": "black"
+     "fg": "black",
+     "b": 1
     },
     "E3": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E4": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E5": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E6": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E7": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E8": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "E9": {
      "ct": "black",
-     "cl": "black"
+     "cl": "black",
+     "bg": "blue",
+     "fg": "black",
+     "b": 1
     },
     "F10": {
      "ct": "black",
@@ -2463,7 +2488,8 @@
      "wl": -1,
      "cl": "black",
      "bg": "purple",
-     "fg": "black"
+     "fg": "black",
+     "b": 1
     },
     "F3": {
      "ct": "black",
