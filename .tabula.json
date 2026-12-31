@@ -29,7 +29,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798686308
+   1798701850
   ],
   "Medication.csv": [
    1798041853,
@@ -2199,7 +2199,7 @@
     "A13": {
      "b": 1,
      "bg": "blue",
-     "fg": "white",
+     "fg": "black",
      "hi": "mark",
      "ct": "black",
      "cb": "black",
@@ -2329,7 +2329,7 @@
     "A28": {
      "b": 1,
      "bg": "blue",
-     "fg": "white",
+     "fg": "black",
      "hi": "mark",
      "ct": "black",
      "cb": "black",
