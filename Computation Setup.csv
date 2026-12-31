@@ -1,10 +1,10 @@
-Desktop Setup,,,
-Computer: Mac Mini,,Keyboard,
-SoC,M5 Pro,Company,Melgeek
-CPU,15 cores,Model,O2
-GPU,16 cores,Key Mechanism,Mechanical
-Memory,48 GB,Profile,Slim
-Storage,512 GB,Connectivity,2.4GHz/Bluetooth
-Ethernet,2.5 Gigabit,Model,O2 for Mac
-Price,"$3,299.00 CAD",Price,$129.00 CAD
-Link,https://tinyurl.com/c2seafxr,Link,https://tinyurl.com/4w6ew6d8
+Desktop Setup,,,,
+Computer: Mac Mini,,Keyboard,,Trackpad
+SoC,M5 Pro,Company,Melgeek,
+CPU,15 cores,Model,O2,
+GPU,16 cores,Key Mechanism,Mechanical,
+Memory,48 GB,Profile,Slim,
+Storage,512 GB,Connectivity,2.4GHz/Bluetooth,
+Ethernet,2.5 Gigabit,Model,O2 for Mac,
+Price,"$3,299.00 CAD",Price,$129.00 CAD,
+Link,https://tinyurl.com/c2seafxr,Link,https://tinyurl.com/4w6ew6d8,
