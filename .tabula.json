@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798685898
+   1798685962
   ],
   "Medication.csv": [
    1798041853,
@@ -2193,9 +2193,9 @@
     "A12": {
      "b": 1,
      "bg": "black",
-     "ct": "white",
-     "cb": "white",
-     "cl": "white"
+     "ct": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "A14": {
      "b": 1,
@@ -2385,10 +2385,10 @@
     },
     "B12": {
      "bg": "black",
-     "ct": "white",
-     "cr": "white",
-     "cb": "white",
-     "cl": "white"
+     "ct": "black",
+     "cr": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "B13": {
      "wl": -1
@@ -3153,7 +3153,8 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "G16": {
      "b": 1,
@@ -3306,7 +3307,8 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "H16": {
      "b": 1,
@@ -3438,7 +3440,8 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "I16": {
      "b": 1,
@@ -3593,7 +3596,8 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "J16": {
      "b": 1,
@@ -3727,7 +3731,9 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c",
+     "cr": "black"
     },
     "K16": {
      "b": 1,
@@ -3865,7 +3871,8 @@
      "fg": "black",
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "L16": {
      "b": 1,
@@ -3969,7 +3976,8 @@
      "ct": "black",
      "cr": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "al": "c"
     },
     "M16": {
      "ct": "black",
@@ -4035,11 +4043,13 @@
     "C3": "D3",
     "E16": "F16",
     "E3": "F3",
+    "G15": "J15",
     "G16": "H16",
     "G3": "H3",
     "I16": "J16",
     "I2": "L2",
     "I3": "J3",
+    "K15": "M15",
     "K16": "M16",
     "K3": "L3"
    }
