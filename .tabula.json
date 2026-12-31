@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798682003
+   1798682042
   ],
   "Medication.csv": [
    1798041853,
@@ -2149,6 +2149,7 @@
   },
   "Computation Setup.csv": {
    "cols": {
+    "A": 107,
     "B": 244,
     "C": 131,
     "D": 244,
@@ -2274,6 +2275,11 @@
     "B11": {
      "wt": 1,
      "ct": "black",
+     "cl": "black"
+    },
+    "B12": {
+     "ct": "black",
+     "cr": "black",
      "cb": "black",
      "cl": "black"
     },
@@ -2350,7 +2356,6 @@
      "fg": "black",
      "wt": 1,
      "ct": "black",
-     "cb": "black",
      "wl": 2,
      "cl": "black"
     },
@@ -2428,7 +2433,6 @@
     },
     "D11": {
      "ct": "black",
-     "cb": "black",
      "cl": "black"
     },
     "D2": {
@@ -2480,7 +2484,6 @@
      "bg": "blue",
      "fg": "black",
      "ct": "black",
-     "cb": "black",
      "cl": "black"
     },
     "E2": {
@@ -2551,7 +2554,6 @@
     "F11": {
      "ct": "black",
      "cr": "black",
-     "cb": "black",
      "cl": "black"
     },
     "F2": {
@@ -2615,7 +2617,6 @@
      "bg": "blue",
      "fg": "black",
      "ct": "black",
-     "cb": "black",
      "cl": "black"
     },
     "G2": {
@@ -2686,7 +2687,6 @@
     "H11": {
      "ct": "black",
      "cr": "black",
-     "cb": "black",
      "cl": "black"
     },
     "H2": {
@@ -2750,7 +2750,6 @@
      "bg": "blue",
      "fg": "black",
      "ct": "black",
-     "cb": "black",
      "cl": "black"
     },
     "I2": {
@@ -2823,7 +2822,6 @@
     "J11": {
      "ct": "black",
      "cr": "black",
-     "cb": "black",
      "cl": "black"
     },
     "J2": {
@@ -2887,7 +2885,6 @@
      "bg": "blue",
      "fg": "black",
      "ct": "black",
-     "cb": "black",
      "cl": "black"
     },
     "K2": {
@@ -2957,7 +2954,6 @@
     "L11": {
      "ct": "black",
      "cr": "black",
-     "cb": "black",
      "cl": "black"
     },
     "L2": {
@@ -3010,6 +3006,7 @@
     "A1": "L1",
     "A2": "B2",
     "A3": "B3",
+    "B12": "L12",
     "C2": "H2",
     "C3": "D3",
     "E3": "F3",
