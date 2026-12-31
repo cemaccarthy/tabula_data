@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798679135
+   1798679169
   ],
   "Medication.csv": [
    1798041853,
@@ -2159,76 +2159,78 @@
     },
     "A2": {
      "b": 1,
-     "wt": 2,
-     "wl": 2,
+     "wt": 1,
+     "wl": 1,
      "ct": "black",
      "cl": "black",
      "bg": "purple",
-     "fg": "black"
+     "fg": "black",
+     "wr": 1,
+     "cr": "black"
     },
     "A3": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A4": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A5": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A6": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A7": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A8": {
      "b": 1,
-     "wl": 2,
+     "wl": 1,
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "A9": {
      "b": 1,
-     "wb": 2,
-     "wl": 2,
+     "wb": 1,
+     "wl": 1,
      "cb": "black",
      "cl": "black",
      "bg": "blue",
      "fg": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black"
     },
     "B2": {
@@ -2243,112 +2245,109 @@
      "cl": "black"
     },
     "B3": {
-     "wt": 2,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "wt": 1,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
+     "cl": "black",
+     "ct": "black"
     },
     "B4": {
      "al": "l",
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "B5": {
      "al": "l",
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "B6": {
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "B7": {
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "B8": {
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "B9": {
-     "wb": 2,
+     "wb": 1,
      "cb": "black",
-     "wt": 2,
+     "wt": 1,
      "ct": "black",
-     "wl": 2,
+     "wr": 1,
+     "cr": "black",
+     "wl": 1,
      "cl": "black"
     },
     "C2": {
      "b": 1,
-     "wt": 2,
-     "wr": 2,
-     "wl": 2,
-     "cl": "black",
+     "wt": 1,
+     "wr": 1,
      "ct": "black",
      "cr": "black",
      "bg": "purple",
-     "fg": "black"
+     "fg": "black",
+     "wb": 1,
+     "cb": "black"
     },
     "C3": {
-     "b": 1,
-     "wt": 2,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "b": 1
     },
     "C4": {
      "b": 1,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "ct": "black"
     },
     "C5": {
      "b": 1,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "ct": "black"
     },
     "C6": {
      "b": 1,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "ct": "black"
     },
     "C7": {
      "b": 1,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "ct": "black"
     },
     "C8": {
      "b": 1,
-     "ct": "black",
-     "wl": 2,
-     "cl": "black"
+     "ct": "black"
     },
     "C9": {
      "b": 1,
      "ct": "black",
-     "cb": "black",
-     "wl": 2,
-     "cl": "black"
+     "cb": "black"
     },
     "D2": {
      "bg": "purple",
      "fg": "black"
     },
     "D3": {
-     "ct": "black",
      "cr": "black",
      "cl": "black"
     },
