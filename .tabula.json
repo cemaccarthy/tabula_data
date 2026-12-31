@@ -29,7 +29,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798702147
+   1798702178
   ],
   "Medication.csv": [
    1798041853,
@@ -3398,9 +3398,9 @@
      "fg": "black",
      "cb": "black",
      "wb": 3,
-     "ct": "black",
-     "wl": 3,
-     "cl": "black"
+     "wl": 2,
+     "cl": "black",
+     "ct": "black"
     },
     "G18": {
      "b": 1,
@@ -4088,9 +4088,9 @@
      "cb": "black",
      "wr": 3,
      "wb": 3,
-     "ct": "black",
-     "wl": 3,
-     "cl": "black"
+     "wl": 2,
+     "cl": "black",
+     "ct": "black"
     },
     "K18": {
      "b": 1,
