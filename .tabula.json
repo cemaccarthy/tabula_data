@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798678700
+   1798678758
   ],
   "Medication.csv": [
    1798041853,
@@ -2149,41 +2149,115 @@
   },
   "Computation Setup.csv": {
    "cols": {
-    "B": 107
+    "B": 123
    },
    "cells": {
     "A1": {
      "b": 1
     },
     "A2": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "ct": "black",
+     "cl": "black"
     },
     "A3": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A4": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A5": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A6": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A7": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A8": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wl": 2,
+     "cl": "black"
     },
     "A9": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wb": 2,
+     "wl": 2,
+     "cb": "black",
+     "cl": "black"
+    },
+    "B2": {
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "ct": "black",
+     "cr": "black"
+    },
+    "B3": {
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
     },
     "B4": {
-     "al": "l"
+     "al": "l",
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
     },
     "B5": {
-     "al": "l"
+     "al": "l",
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
+    },
+    "B6": {
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
+    },
+    "B7": {
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
+    },
+    "B8": {
+     "wt": 2,
+     "wr": 2,
+     "wl": 2,
+     "cr": "black"
+    },
+    "B9": {
+     "wt": 2,
+     "wr": 2,
+     "wb": 2,
+     "wl": 2,
+     "cr": "black",
+     "cb": "black"
     }
    }
   },
