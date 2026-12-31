@@ -23,7 +23,7 @@
   ],
   "Coffee/Equipment Purchasing List.csv": [
    1798760196,
-   1798760642
+   1798760687
   ],
   "Medication.csv": [
    1798041853,
@@ -443,7 +443,11 @@
    }
   },
   "Coffee/Equipment Purchasing List.csv": {
-   "head": true
+   "head": true,
+   "cols": {
+    "A": 147,
+    "B": 147
+   }
   },
   "Medication.csv": {
    "trim": {
