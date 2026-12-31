@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798683899
+   1798684115
   ],
   "Medication.csv": [
    1798041853,
@@ -2812,7 +2812,6 @@
      "bg": "purple",
      "fg": "black",
      "wl": 2,
-     "cr": "black",
      "cl": "black",
      "ct": "black"
     },
@@ -2959,22 +2958,18 @@
      "cl": "black"
     },
     "F16": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F17": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F18": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F19": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
@@ -2985,22 +2980,18 @@
      "fg": "black"
     },
     "F20": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F21": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F22": {
-     "cr": "black",
      "ct": "black",
      "cl": "black"
     },
     "F23": {
-     "cr": "black",
      "ct": "black",
      "cb": "black",
      "cl": "black"
@@ -3068,11 +3059,76 @@
     "G13": {
      "wl": -1
     },
+    "G15": {
+     "b": 1,
+     "bg": "purple",
+     "fg": "black",
+     "cr": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G16": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G17": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G18": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "G19": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
     "G2": {
      "b": 1,
      "al": "c",
      "bg": "green",
      "fg": "black"
+    },
+    "G20": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G21": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G22": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black"
+    },
+    "G23": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "cl": "black",
+     "ct": "black",
+     "cb": "black"
     },
     "G3": {
      "b": 1,
@@ -3144,11 +3200,61 @@
     "H13": {
      "wl": -1
     },
+    "H15": {
+     "b": 1,
+     "bg": "purple",
+     "fg": "black",
+     "wl": -1,
+     "ct": "black",
+     "cr": "black",
+     "cl": "black"
+    },
+    "H16": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H17": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H18": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H19": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
     "H2": {
      "b": 1,
      "al": "c",
      "bg": "green",
      "fg": "black"
+    },
+    "H20": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H21": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H22": {
+     "cr": "black",
+     "ct": "black",
+     "cl": "black"
+    },
+    "H23": {
+     "cr": "black",
+     "ct": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "H3": {
      "b": 1,
@@ -3492,6 +3598,7 @@
     "C3": "D3",
     "E15": "F15",
     "E3": "F3",
+    "G15": "H15",
     "G3": "H3",
     "I2": "L2",
     "I3": "J3",
