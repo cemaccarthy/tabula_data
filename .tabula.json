@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798681879
+   1798681908
   ],
   "Medication.csv": [
    1798041853,
@@ -2267,8 +2267,6 @@
     "B10": {
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
@@ -2276,9 +2274,7 @@
      "wt": 1,
      "ct": "black",
      "cb": "black",
-     "cl": "black",
-     "wr": 2,
-     "cr": "black"
+     "cl": "black"
     },
     "B2": {
      "bg": "green",
@@ -2299,8 +2295,6 @@
     "B4": {
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
@@ -2308,8 +2302,6 @@
      "al": "l",
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
@@ -2317,32 +2309,24 @@
      "al": "l",
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
     "B7": {
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
     "B8": {
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
     "B9": {
      "wt": 1,
      "ct": "black",
-     "wr": 2,
-     "cr": "black",
      "wl": 1,
      "cl": "black"
     },
@@ -2353,7 +2337,9 @@
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C11": {
      "b": 1,
@@ -2361,7 +2347,9 @@
      "fg": "black",
      "wt": 1,
      "ct": "black",
-     "cb": "black"
+     "cb": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C2": {
      "wb": 1,
@@ -2380,37 +2368,49 @@
     "C4": {
      "b": 1,
      "bg": "blue",
-     "fg": "black"
+     "fg": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C5": {
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C6": {
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C7": {
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C8": {
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "C9": {
      "b": 1,
      "bg": "blue",
      "fg": "black",
-     "ct": "black"
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "D1": {
      "bg": "red"
