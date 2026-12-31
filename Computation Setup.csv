@@ -1,9 +1,9 @@
-Desktop Setup,,
-Computer: Mac Mini,,Keyboard
-SoC,M5 Pro,
-CPU,15 cores,
-GPU,16 cores,
-Memory,48 GB,
-Storage,512 GB,
-Ethernet,2.5 Gigabit,
-Price,"$3,299.00 CAD",
+Desktop Setup,,,
+Computer: Mac Mini,,Keyboard,
+SoC,M5 Pro,Company,Melgeek
+CPU,15 cores,Model,
+GPU,16 cores,,
+Memory,48 GB,,
+Storage,512 GB,,
+Ethernet,2.5 Gigabit,,
+Price,"$3,299.00 CAD",,
