@@ -29,7 +29,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798702113
+   1798702142
   ],
   "Medication.csv": [
    1798041853,
@@ -2235,8 +2235,6 @@
      "ct": "black",
      "wr": 2,
      "cr": "black",
-     "wb": 1,
-     "cb": "black",
      "wl": 2,
      "cl": "black"
     },
@@ -2247,9 +2245,10 @@
      "fg": "black",
      "cb": "black",
      "cl": "black",
-     "cr": "black",
-     "wr": 2,
-     "wl": 2
+     "wl": 2,
+     "wb": 2,
+     "wt": 2,
+     "ct": "black"
     },
     "A18": {
      "b": 1,
@@ -3397,7 +3396,11 @@
      "al": "c",
      "bg": "green",
      "fg": "black",
-     "cb": "black"
+     "cb": "black",
+     "wb": 2,
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "G18": {
      "b": 1,
@@ -4083,8 +4086,11 @@
      "fg": "black",
      "cr": "black",
      "cb": "black",
-     "cl": "black",
-     "wr": 2
+     "wr": 2,
+     "wb": 2,
+     "ct": "black",
+     "wl": 2,
+     "cl": "black"
     },
     "K18": {
      "b": 1,
