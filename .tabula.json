@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798681860
+   1798681879
   ],
   "Medication.csv": [
    1798041853,
@@ -2194,13 +2194,15 @@
      "cl": "black",
      "bg": "green",
      "b": 1,
-     "fg": "black"
+     "fg": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "A3": {
      "b": 1,
      "bg": "purple",
      "fg": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2265,7 +2267,7 @@
     "B10": {
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2274,7 +2276,9 @@
      "wt": 1,
      "ct": "black",
      "cb": "black",
-     "cl": "black"
+     "cl": "black",
+     "wr": 2,
+     "cr": "black"
     },
     "B2": {
      "bg": "green",
@@ -2295,7 +2299,7 @@
     "B4": {
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2304,7 +2308,7 @@
      "al": "l",
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2313,7 +2317,7 @@
      "al": "l",
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2321,7 +2325,7 @@
     "B7": {
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2329,7 +2333,7 @@
     "B8": {
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2337,7 +2341,7 @@
     "B9": {
      "wt": 1,
      "ct": "black",
-     "wr": 1,
+     "wr": 2,
      "cr": "black",
      "wl": 1,
      "cl": "black"
@@ -2357,13 +2361,11 @@
      "fg": "black",
      "wt": 1,
      "ct": "black",
-     "cb": "black",
-     "cl": "black"
+     "cb": "black"
     },
     "C2": {
      "wb": 1,
      "cb": "black",
-     "cl": "black",
      "bg": "green",
      "b": 1,
      "fg": "black"
