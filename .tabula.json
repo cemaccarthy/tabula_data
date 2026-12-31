@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798679169
+   1798679225
   ],
   "Medication.csv": [
    1798041853,
@@ -2157,6 +2157,15 @@
     "A1": {
      "b": 1
     },
+    "A10": {
+     "wt": 1,
+     "ct": "black",
+     "cb": "black",
+     "cl": "black",
+     "b": 1,
+     "fg": "black",
+     "bg": "blue"
+    },
     "A2": {
      "b": 1,
      "wt": 1,
@@ -2224,14 +2233,18 @@
     },
     "A9": {
      "b": 1,
-     "wb": 1,
      "wl": 1,
-     "cb": "black",
      "cl": "black",
      "bg": "blue",
      "fg": "black",
      "wt": 1,
      "ct": "black"
+    },
+    "B10": {
+     "wt": 1,
+     "ct": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "B2": {
      "wt": 2,
@@ -2295,13 +2308,20 @@
      "cl": "black"
     },
     "B9": {
-     "wb": 1,
-     "cb": "black",
      "wt": 1,
      "ct": "black",
      "wr": 1,
      "cr": "black",
      "wl": 1,
+     "cl": "black"
+    },
+    "C10": {
+     "b": 1,
+     "bg": "blue",
+     "fg": "black",
+     "wt": 1,
+     "ct": "black",
+     "cb": "black",
      "cl": "black"
     },
     "C2": {
@@ -2316,32 +2336,51 @@
      "cb": "black"
     },
     "C3": {
-     "b": 1
+     "b": 1,
+     "bg": "blue",
+     "fg": "black"
     },
     "C4": {
      "b": 1,
-     "ct": "black"
+     "ct": "black",
+     "bg": "blue",
+     "fg": "black"
     },
     "C5": {
      "b": 1,
-     "ct": "black"
+     "ct": "black",
+     "bg": "blue",
+     "fg": "black"
     },
     "C6": {
      "b": 1,
-     "ct": "black"
+     "ct": "black",
+     "bg": "blue",
+     "fg": "black"
     },
     "C7": {
      "b": 1,
-     "ct": "black"
+     "ct": "black",
+     "bg": "blue",
+     "fg": "black"
     },
     "C8": {
      "b": 1,
-     "ct": "black"
+     "ct": "black",
+     "bg": "blue",
+     "fg": "black"
     },
     "C9": {
      "b": 1,
      "ct": "black",
-     "cb": "black"
+     "bg": "blue",
+     "fg": "black"
+    },
+    "D10": {
+     "ct": "black",
+     "cr": "black",
+     "cb": "black",
+     "cl": "black"
     },
     "D2": {
      "bg": "purple",
@@ -2379,7 +2418,6 @@
     "D9": {
      "ct": "black",
      "cr": "black",
-     "cb": "black",
      "cl": "black"
     }
    },
