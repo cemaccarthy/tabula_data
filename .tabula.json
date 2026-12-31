@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798679091
+   1798679123
   ],
   "Medication.csv": [
    1798041853,
@@ -2164,9 +2164,7 @@
      "ct": "black",
      "cl": "black",
      "bg": "purple",
-     "fg": "black",
-     "wr": 2,
-     "cr": "black"
+     "fg": "black"
     },
     "A3": {
      "b": 1,
@@ -2305,7 +2303,17 @@
      "cl": "black"
     },
     "C2": {
-     "b": 1
+     "b": 1,
+     "wt": 2,
+     "wr": 2,
+     "wb": 2,
+     "wl": 2,
+     "cl": "black",
+     "ct": "black",
+     "cr": "black",
+     "cb": "black",
+     "bg": "purple",
+     "fg": "black"
     },
     "C3": {
      "b": 1
@@ -2327,6 +2335,10 @@
     },
     "C9": {
      "b": 1
+    },
+    "D2": {
+     "bg": "purple",
+     "fg": "black"
     }
    },
    "merges": {
