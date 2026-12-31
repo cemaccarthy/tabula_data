@@ -28,7 +28,7 @@
   ],
   "Computation Setup.csv": [
    1798626437,
-   1798685006
+   1798685092
   ],
   "Medication.csv": [
    1798041853,
@@ -3732,8 +3732,7 @@
     },
     "L18": {
      "ct": "black",
-     "cl": "black",
-     "al": "l"
+     "cl": "black"
     },
     "L19": {
      "ct": "black",

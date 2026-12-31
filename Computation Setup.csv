@@ -15,7 +15,7 @@ Laptop Setup,,,,,,,,,,,,
 Raspberry Pi CM5,,Argon One Up CM5 Latop Shell,,Internal SSD Storage,,Charging Cable,,Charging Adapter,,Stickers,,
 Processor,ARM Cortex®-A76 2.4GHz,Display,"14-inch IPS, 1920×1200, 60Hz",Company,Samsung,Company,Sharge,Company,Apple,Description,Price,Link
 Cores,4,Storage,M.2 PCIe Gen3 x1 for NVMe,Model,9100 Pro,Connector,USB Type-C,Model,Dynamic Power Adapter,Powered by Raspberry Pi,$4.71 CAD,https://tinyurl.com/az4nd5yj
-Graphics,VideoCore VII,USB Ports,"USB 3.0 Type-A, USB 2.0 Type-A, two USB-C",Read/Write Speed,"7,450MB/s",Cable,USB,W,40,,,
+Graphics,VideoCore VII,USB Ports,"USB 3.0 Type-A, USB 2.0 Type-A, two USB-C",Read/Write Speed,"7,450MB/s",Cable,USB,W,40,Tux Linux Sticker,$4.71 CAD,
 Memory,16GB LPDDR4X,Other Ports,"HDMI 2.0, headphone jack",Drive Type,PCIe Gen4 M.2 NVMe,Speed (Maximum),240W Max (Fast Charging),W (Maximum),60,,,
 Wireless,DB Wi-Fi 5 and Bluetooth 5.0 / BLE,Audio/Video,"2MP webcam, dual mics and stereo speakers",Length,2.65 cm,Length,1.5 m,Compatibility,Devices with a USB Type-C Charging Port,,,
 Storage Interface,"eMMC, SDIO",Body,Aluminum Alloy,Storage Size,1 TB,Data Transfer Rate,480 Mbps,Colour,White,,,
