@@ -44,7 +44,7 @@
   ],
   "Personal/Personal Devices Purchasing List.csv": [
    1798904766,
-   1798904787
+   1798904833
   ],
   "Personal/VR Porn Setup.csv": [
    1798686353,
@@ -5980,7 +5980,10 @@
    }
   },
   "Personal/Personal Devices Purchasing List.csv": {
-   "head": true
+   "head": true,
+   "cols": {
+    "A": 115
+   }
   },
   "Personal/VR Porn Setup.csv": {
    "head": true,
