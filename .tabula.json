@@ -10,6 +10,7 @@
   "Personal/Argon One Up + RP CM5 Spec Sheet.csv": -11,
   "Personal/Colouring.csv": -7,
   "Personal/Computation Setup.csv": -12,
+  "Personal/Personal Devices Purchasing List.csv": -15,
   "Personal/VR Porn Setup.csv": -13
  },
  "times": {
@@ -40,6 +41,10 @@
   "Personal/Computation Setup.csv": [
    1798626437,
    1798702377
+  ],
+  "Personal/Personal Devices Purchasing List.csv": [
+   1798904766,
+   1798904787
   ],
   "Personal/VR Porn Setup.csv": [
    1798686353,
@@ -5973,6 +5978,9 @@
     "K18": "M18",
     "K3": "L3"
    }
+  },
+  "Personal/Personal Devices Purchasing List.csv": {
+   "head": true
   },
   "Personal/VR Porn Setup.csv": {
    "head": true,
